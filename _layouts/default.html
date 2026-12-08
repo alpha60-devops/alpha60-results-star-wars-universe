@@ -12,15 +12,15 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 
     <!-- Preload the regular weight of Noto Sans -->
-    <link rel="preload" href="../resources/fonts/noto-sans-v42-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/resources/fonts/' | relative_url }}noto-sans-v42-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Preload the italic weight of Noto Sans -->
-    <link rel="preload" href="../resources/fonts/noto-sans-v42-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/resources/fonts/' | relative_url }}noto-sans-v42-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Preload the bold weight (only if it's used immediately "above the fold") -->
-    <link rel="preload" href="../resources/fonts/noto-sans-v42-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/resources/fonts/' | relative_url }}noto-sans-v42-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
 
     <style>
 /* noto-sans-regular - latin */
@@ -29,7 +29,7 @@
   font-family: 'Noto Sans';
   font-style: normal;
   font-weight: 400;
-  src: url('../resources/fonts/noto-sans-v42-latin-regular.woff2') format('woff2');
+  src: url('{{ '/resources/fonts/' | relative_url }}noto-sans-v42-latin-regular.woff2') format('woff2');
 }
 
 /* noto-sans-italic - latin */
@@ -38,7 +38,7 @@
   font-family: 'Noto Sans';
   font-style: italic;
   font-weight: 400;
-  src: url('../resources/fonts/noto-sans-v42-latin-italic.woff2') format('woff2');
+  src: url('{{ '/resources/fonts/' | relative_url }}noto-sans-v42-latin-italic.woff2') format('woff2');
 }
 
 /* noto-sans-700 - latin */
@@ -47,7 +47,7 @@
   font-family: 'Noto Sans';
   font-style: normal;
   font-weight: 700;
-  src: url('../resources/fonts/noto-sans-v42-latin-700.woff2') format('woff2');
+  src: url('{{ '/resources/fonts/' | relative_url }}noto-sans-v42-latin-700.woff2') format('woff2');
 }
 
 /* don't render below the fold: 80% on the images and svgs is rougly 480px*/

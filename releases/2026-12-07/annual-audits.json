@@ -1,0 +1,274 @@
+{
+  "sources": [
+    {
+      "repository": "alpha60-devops/alpha60-results-2017",
+      "revision": "fe1c0d7139ce5edf933535f5eb18c5a4f1034d0e",
+      "audit_pages": 44,
+      "audit_content_sha256": "3b26516eb05437cd46564f8aacb9badab2438e6c9aa662e5ea580dfac375e278"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2018",
+      "revision": "f4dd32b081e5daca3962e0e6614515e24ecf9565",
+      "audit_pages": 49,
+      "audit_content_sha256": "ced9653896950babc98088919bf594ff4f1cd850e268194b527f6fe5a809134b"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2019",
+      "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+      "audit_pages": 53,
+      "audit_content_sha256": "66bce73cab01a42ab9e664e5a27ea2085fa34bc8413333844e232d07872019d1"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2020",
+      "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+      "audit_pages": 52,
+      "audit_content_sha256": "62d61bdf56f68cb414dfbea12f9829921e4f0a3347e400703cb902bd6b06b70f"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2021",
+      "revision": "0771af164ae850b44e30aacbf5f2461f428d8362",
+      "audit_pages": 83,
+      "audit_content_sha256": "e3e8b78e8b6321bbfb6dcc2e6109c1ee329adb4f5e5811b93fae226651328359"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2022",
+      "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+      "audit_pages": 69,
+      "audit_content_sha256": "bdd9e31606755f55bdfd2e4807fe6017c90108f69c3b4065581b03de12af309f"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2023",
+      "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+      "audit_pages": 71,
+      "audit_content_sha256": "2c7e1d54cf7a21626a05fb43df637961fac8034e839fa4037e36db1c292260fc"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2024",
+      "revision": "57007e589fef15fce09d558f902c7340a7d32dec",
+      "audit_pages": 69,
+      "audit_content_sha256": "2400e1f38cfabf255a4206f142587df922fc701ecaa3b0d017aae7f8161b4d73"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2025",
+      "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+      "audit_pages": 85,
+      "audit_content_sha256": "456e65f5d77d30d1322e2824787cc8556e4f5bbb6c4f787f10ec5565912d3e5e"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2026",
+      "revision": "d1f08c505b62648b7d2dd7d1d98fd35935506c2c",
+      "audit_pages": 98,
+      "audit_content_sha256": "509906939d2eb7317c4e7bdeca19b111526b014ee852427ab9d661e71078be0d"
+    }
+  ],
+  "records": [
+    {
+      "title": "Ahsoka",
+      "key": "ahsoka-101",
+      "year": 2023,
+      "sample_start": "2023-08-23",
+      "sample_end": "2024-02-20",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Ahsoka",
+      "key": "ahsoka-108",
+      "year": 2023,
+      "sample_start": "2023-10-04",
+      "sample_end": "2024-04-02",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-108-sample-cache-audit.html"
+    },
+    {
+      "title": "Andor",
+      "key": "andor-101",
+      "year": 2022,
+      "sample_start": "2022-09-21",
+      "sample_end": "2023-03-21",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Andor",
+      "key": "andor-112",
+      "year": 2025,
+      "sample_start": "2025-04-23",
+      "sample_end": "2025-08-12",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-112-sample-cache-audit.html"
+    },
+    {
+      "title": "Andor",
+      "key": "andor-112",
+      "year": 2022,
+      "sample_start": "2022-11-23",
+      "sample_end": "2023-03-07",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-112-sample-cache-audit.html"
+    },
+    {
+      "title": "Andor",
+      "key": "andor-201",
+      "year": 2025,
+      "sample_start": "2025-04-23",
+      "sample_end": "2025-10-27",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-201-sample-cache-audit.html"
+    },
+    {
+      "title": "Andor",
+      "key": "andor-210",
+      "year": 2025,
+      "sample_start": "2025-05-14",
+      "sample_end": "2025-11-12",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-210-sample-cache-audit.html"
+    },
+    {
+      "title": "Lego Star Wars Holiday Special 2020",
+      "key": "lego-star-wars-holiday-special-2020",
+      "year": 2020,
+      "sample_start": "2020-11-17",
+      "sample_end": "2020-12-28",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/lego-star-wars-holiday-special-2020-sample-cache-audit.html"
+    },
+    {
+      "title": "Obi-Wan Kenobi",
+      "key": "obi-wan-kenobi-101",
+      "year": 2022,
+      "sample_start": "2022-05-27",
+      "sample_end": "2022-09-29",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/obi-wan-kenobi-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Obi-Wan Kenobi",
+      "key": "obi-wan-kenobi-106",
+      "year": 2022,
+      "sample_start": "2022-06-22",
+      "sample_end": "2022-10-04",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/obi-wan-kenobi-106-sample-cache-audit.html"
+    },
+    {
+      "title": "Star Wars: Maul - Shadow Lord",
+      "key": "maul-shadow-lord-101",
+      "year": 2026,
+      "sample_start": "2026-04-06",
+      "sample_end": "2026-09-28",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/maul-shadow-lord-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Star Wars: Tales of the Jedi",
+      "key": "tales-of-the-jedi-01",
+      "year": 2022,
+      "sample_start": "2022-10-26",
+      "sample_end": "2023-02-14",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/tales-of-the-jedi-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Star Wars: Visions",
+      "key": "star-wars-visions-01",
+      "year": 2021,
+      "sample_start": "2021-09-22",
+      "sample_end": "2021-12-08",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/star-wars-visions-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Star Wars: Visions",
+      "key": "star-wars-visions-03",
+      "year": 2025,
+      "sample_start": "2025-10-29",
+      "sample_end": "2026-04-28",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/star-wars-visions-03-sample-cache-audit.html"
+    },
+    {
+      "title": "Star Wars: Visions Presents — The Ninth Jedi",
+      "key": "star-wars-visions-the-ninth-jedi-01",
+      "year": 2026,
+      "sample_start": "2026-08-14",
+      "sample_end": "2026-11-09",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/star-wars-visions-the-ninth-jedi-01-sample-cache-audit.html"
+    },
+    {
+      "title": "The Acolyte",
+      "key": "acolyte-101",
+      "year": 2024,
+      "sample_start": "2024-06-05",
+      "sample_end": "2024-12-03",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-101-sample-cache-audit.html"
+    },
+    {
+      "title": "The Acolyte",
+      "key": "acolyte-107",
+      "year": 2026,
+      "sample_start": "2026-05-04",
+      "sample_end": "2026-08-25",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/acolyte-107-sample-cache-audit.html"
+    },
+    {
+      "title": "The Acolyte",
+      "key": "acolyte-107",
+      "year": 2024,
+      "sample_start": "2026-05-04",
+      "sample_end": "2026-07-26",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-107-sample-cache-audit.html"
+    },
+    {
+      "title": "The Book of Boba Fett",
+      "key": "book-of-boba-fett-107",
+      "year": 2022,
+      "sample_start": "2022-02-09",
+      "sample_end": "2022-04-26",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/book-of-boba-fett-107-sample-cache-audit.html"
+    },
+    {
+      "title": "The Mandalorian",
+      "key": "mandalorian-101",
+      "year": 2019,
+      "sample_start": "2019-11-12",
+      "sample_end": "2019-12-23",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-101-sample-cache-audit.html"
+    },
+    {
+      "title": "The Mandalorian",
+      "key": "mandalorian-102",
+      "year": 2019,
+      "sample_start": "2019-11-15",
+      "sample_end": "2020-01-02",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-102-sample-cache-audit.html"
+    },
+    {
+      "title": "The Mandalorian",
+      "key": "mandalorian-108",
+      "year": 2019,
+      "sample_start": "2019-12-27",
+      "sample_end": "2020-06-25",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-108-sample-cache-audit.html"
+    },
+    {
+      "title": "The Mandalorian",
+      "key": "mandalorian-201",
+      "year": 2020,
+      "sample_start": "2020-10-30",
+      "sample_end": "2020-12-17",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mandalorian-201-sample-cache-audit.html"
+    },
+    {
+      "title": "The Mandalorian",
+      "key": "mandalorian-208",
+      "year": 2020,
+      "sample_start": "2020-12-18",
+      "sample_end": "2021-06-17",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mandalorian-208-sample-cache-audit.html"
+    },
+    {
+      "title": "The Mandalorian",
+      "key": "mandalorian-301",
+      "year": 2023,
+      "sample_start": "2023-03-01",
+      "sample_end": "2023-08-29",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/mandalorian-301-sample-cache-audit.html"
+    },
+    {
+      "title": "The Mandalorian",
+      "key": "mandalorian-308",
+      "year": 2023,
+      "sample_start": "2023-04-19",
+      "sample_end": "2023-08-01",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/mandalorian-308-sample-cache-audit.html"
+    }
+  ]
+}

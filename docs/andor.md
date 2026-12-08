@@ -13,6 +13,10 @@ description: "Analysis of Andor Seasons 1 and 2 peer-to-peer distribution."
 
 
 # Andor Seasons 1 and 2
+
+{::nomarkdown}
+{% include collection-comparison.html %}
+{:/}
 <div style="height: 50px;"></div>
 
 ## Graphs

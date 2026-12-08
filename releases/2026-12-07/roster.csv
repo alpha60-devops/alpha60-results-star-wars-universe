@@ -1,0 +1,27 @@
+sample,annual_key,title,start,end,source_year,observed_weeks,audit_url
+acolyte-101,acolyte-101,The Acolyte,2024-06-05,2024-12-03,2024,26,https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-101-sample-cache-audit.html
+acolyte-107-2024,acolyte-107,The Acolyte,2024-07-10,2025-01-07,,26,
+acolyte-107-2026,acolyte-107,The Acolyte,2026-05-04,2026-06-14,,6,
+ahsoka-101,ahsoka-101,Ahsoka,2023-08-23,2024-02-20,2023,26,https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-101-sample-cache-audit.html
+ahsoka-108,ahsoka-108,Ahsoka,2023-10-04,2024-04-02,2023,26,https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-108-sample-cache-audit.html
+andor-101,andor-101,Andor,2022-09-21,2023-03-21,2022,26,https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-101-sample-cache-audit.html
+andor-112-2022,andor-112,Andor,2022-11-23,2023-03-07,2022,15,https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-112-sample-cache-audit.html
+andor-112-2025,andor-112,Andor,2025-04-23,2025-08-12,2025,16,https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-112-sample-cache-audit.html
+andor-201,andor-201,Andor,2025-04-23,2025-10-27,2025,26,https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-201-sample-cache-audit.html
+andor-210,andor-210,Andor,2025-05-14,2025-11-12,2025,27,https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-210-sample-cache-audit.html
+book-of-boba-fett-107,book-of-boba-fett-107,The Book of Boba Fett,2022-02-09,2022-04-26,2022,11,https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/book-of-boba-fett-107-sample-cache-audit.html
+lego-star-wars-holiday-special-2020,lego-star-wars-holiday-special-2020,Lego Star Wars Holiday Special 2020,2020-11-17,2020-12-28,2020,6,https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/lego-star-wars-holiday-special-2020-sample-cache-audit.html
+mandalorian-101,mandalorian-101,The Mandalorian,2019-11-12,2019-12-23,2019,6,https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-101-sample-cache-audit.html
+mandalorian-102,mandalorian-102,The Mandalorian,2019-11-15,2020-01-02,2019,7,https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-102-sample-cache-audit.html
+mandalorian-108,mandalorian-108,The Mandalorian,2019-12-27,2020-06-25,2019,26,https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-108-sample-cache-audit.html
+mandalorian-201,mandalorian-201,The Mandalorian,2020-10-30,2020-12-17,2020,7,https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mandalorian-201-sample-cache-audit.html
+mandalorian-208,mandalorian-208,The Mandalorian,2020-12-18,2021-06-17,2020,26,https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mandalorian-208-sample-cache-audit.html
+mandalorian-301,mandalorian-301,The Mandalorian,2023-03-01,2023-08-29,2023,26,https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/mandalorian-301-sample-cache-audit.html
+mandalorian-308,mandalorian-308,The Mandalorian,2023-04-19,2023-08-01,2023,15,https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/mandalorian-308-sample-cache-audit.html
+maul-shadow-lord-101,maul-shadow-lord-101,Star Wars: Maul - Shadow Lord,2026-04-07,2026-06-22,,11,
+obi-wan-kenobi-101,obi-wan-kenobi-101,Obi-Wan Kenobi,2022-05-27,2022-09-29,2022,18,https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/obi-wan-kenobi-101-sample-cache-audit.html
+obi-wan-kenobi-106,obi-wan-kenobi-106,Obi-Wan Kenobi,2022-06-22,2022-10-04,2022,15,https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/obi-wan-kenobi-106-sample-cache-audit.html
+star-wars-visions-01,star-wars-visions-01,Star Wars: Visions,2021-09-22,2021-12-08,2021,12,https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/star-wars-visions-01-sample-cache-audit.html
+star-wars-visions-03,star-wars-visions-03,Star Wars: Visions,2025-10-29,2026-04-28,2025,26,https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/star-wars-visions-03-sample-cache-audit.html
+tales-of-the-jedi-01,tales-of-the-jedi-01,Star Wars: Tales of the Jedi,2022-10-26,2023-02-14,2022,16,https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/tales-of-the-jedi-01-sample-cache-audit.html
+star-wars-visions-the-ninth-jedi-01,star-wars-visions-the-ninth-jedi-01,Star Wars: Visions Presents — The Ninth Jedi,2026-08-14,2026-11-09,2026,13,https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/star-wars-visions-the-ninth-jedi-01-sample-cache-audit.html

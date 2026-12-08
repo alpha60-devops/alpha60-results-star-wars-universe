@@ -1,0 +1,116 @@
+{
+  "id": "star-wars-universe",
+  "title": "Star Wars Universe",
+  "repository": "alpha60-results-star-wars-universe",
+  "original": "alpha60-results-star-wars-universe",
+  "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+  "aliases": [
+    "Star Wars",
+    "SWU"
+  ],
+  "scope": "Sampled Star Wars streaming series and specials, including animation.",
+  "study": "docs/andor.html",
+  "question": "How did the same Andor finale circulate in two different sampling periods?",
+  "pair": [
+    "andor-112-2022",
+    "andor-112-2025"
+  ],
+  "labels": [
+    "Andor finale · 2022",
+    "Andor finale · 2025"
+  ],
+  "notes": "The original roster listed 24 keys. Its Acolyte finale key covers two archived sampling windows. The Ninth Jedi joins this edition from the 2026 annual roster. The theatrical film The Mandalorian and Grogu is linked as related viewing outside the streaming-series and specials selection.",
+  "related": [
+    {
+      "key": "mandalorian-and-grogu",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/mandalorian-and-grogu-sample-cache-audit.html",
+      "decision": "Theatrical feature. Outside the streaming-series and specials roster."
+    }
+  ],
+  "samples": [
+    {
+      "sample": "acolyte-101"
+    },
+    {
+      "sample": "acolyte-107-2024",
+      "annual_key": "acolyte-107"
+    },
+    {
+      "sample": "acolyte-107-2026",
+      "annual_key": "acolyte-107"
+    },
+    {
+      "sample": "ahsoka-101"
+    },
+    {
+      "sample": "ahsoka-108"
+    },
+    {
+      "sample": "andor-101"
+    },
+    {
+      "sample": "andor-112-2022",
+      "annual_key": "andor-112"
+    },
+    {
+      "sample": "andor-112-2025",
+      "annual_key": "andor-112"
+    },
+    {
+      "sample": "andor-201"
+    },
+    {
+      "sample": "andor-210"
+    },
+    {
+      "sample": "book-of-boba-fett-107"
+    },
+    {
+      "sample": "lego-star-wars-holiday-special-2020"
+    },
+    {
+      "sample": "mandalorian-101"
+    },
+    {
+      "sample": "mandalorian-102"
+    },
+    {
+      "sample": "mandalorian-108"
+    },
+    {
+      "sample": "mandalorian-201"
+    },
+    {
+      "sample": "mandalorian-208"
+    },
+    {
+      "sample": "mandalorian-301"
+    },
+    {
+      "sample": "mandalorian-308"
+    },
+    {
+      "sample": "maul-shadow-lord-101"
+    },
+    {
+      "sample": "obi-wan-kenobi-101"
+    },
+    {
+      "sample": "obi-wan-kenobi-106"
+    },
+    {
+      "sample": "star-wars-visions-01"
+    },
+    {
+      "sample": "star-wars-visions-03"
+    },
+    {
+      "sample": "tales-of-the-jedi-01"
+    },
+    {
+      "sample": "star-wars-visions-the-ninth-jedi-01",
+      "annual_source": 2026
+    }
+  ],
+  "release": "2026-12-07"
+}

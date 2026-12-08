@@ -1,0 +1,13 @@
+sample,week,start,end,downloaders,coverage
+star-wars-visions-01,1,2021-09-22,2021-09-28,442561,no reported gap
+star-wars-visions-01,2,2021-09-29,2021-10-05,718594,no reported gap
+star-wars-visions-01,3,2021-10-06,2021-10-12,950044,no reported gap
+star-wars-visions-01,4,2021-10-13,2021-10-19,1148148,no reported gap
+star-wars-visions-01,5,2021-10-20,2021-10-26,1335906,no reported gap
+star-wars-visions-01,6,2021-10-27,2021-11-02,1541393,no reported gap
+star-wars-visions-01,7,2021-11-03,2021-11-09,1742376,no reported gap
+star-wars-visions-01,8,2021-11-10,2021-11-16,1917127,no reported gap
+star-wars-visions-01,9,2021-11-17,2021-11-23,2081493,no reported gap
+star-wars-visions-01,10,2021-11-24,2021-11-30,2259624,no reported gap
+star-wars-visions-01,11,2021-12-01,2021-12-07,2425663,no reported gap
+star-wars-visions-01,12,2021-12-08,2021-12-08,2449889,short final interval

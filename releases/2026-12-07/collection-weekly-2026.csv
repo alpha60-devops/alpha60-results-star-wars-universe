@@ -1,0 +1,31 @@
+sample,week,start,end,downloaders,coverage
+acolyte-107-2026,1,2026-05-04,2026-05-10,2476987,coverage unverified
+acolyte-107-2026,2,2026-05-11,2026-05-17,5296686,coverage unverified
+acolyte-107-2026,3,2026-05-18,2026-05-24,8203883,coverage unverified
+acolyte-107-2026,4,2026-05-25,2026-05-31,10994803,coverage unverified
+acolyte-107-2026,5,2026-06-01,2026-06-07,13524715,coverage unverified
+acolyte-107-2026,6,2026-06-08,2026-06-14,15767791,coverage unverified
+maul-shadow-lord-101,1,2026-04-07,2026-04-13,2071530,coverage unverified
+maul-shadow-lord-101,2,2026-04-14,2026-04-20,4415139,coverage unverified
+maul-shadow-lord-101,3,2026-04-21,2026-04-27,6606019,coverage unverified
+maul-shadow-lord-101,4,2026-04-28,2026-05-04,8747040,coverage unverified
+maul-shadow-lord-101,5,2026-05-05,2026-05-11,10860371,coverage unverified
+maul-shadow-lord-101,6,2026-05-12,2026-05-18,13079968,coverage unverified
+maul-shadow-lord-101,7,2026-05-19,2026-05-25,15361847,coverage unverified
+maul-shadow-lord-101,8,2026-05-26,2026-06-01,17480901,coverage unverified
+maul-shadow-lord-101,9,2026-06-02,2026-06-08,19335541,coverage unverified
+maul-shadow-lord-101,10,2026-06-09,2026-06-15,21123690,coverage unverified
+maul-shadow-lord-101,11,2026-06-16,2026-06-22,23377970,coverage unverified
+star-wars-visions-the-ninth-jedi-01,1,2026-08-14,2026-08-20,1155340,sampling gap
+star-wars-visions-the-ninth-jedi-01,2,2026-08-21,2026-08-27,2461452,no reported gap
+star-wars-visions-the-ninth-jedi-01,3,2026-08-28,2026-09-03,3750223,no reported gap
+star-wars-visions-the-ninth-jedi-01,4,2026-09-04,2026-09-10,4923708,no reported gap
+star-wars-visions-the-ninth-jedi-01,5,2026-09-11,2026-09-17,5905903,no reported gap
+star-wars-visions-the-ninth-jedi-01,6,2026-09-18,2026-09-24,6868406,no reported gap
+star-wars-visions-the-ninth-jedi-01,7,2026-09-25,2026-10-01,7930004,no reported gap
+star-wars-visions-the-ninth-jedi-01,8,2026-10-02,2026-10-08,9042419,no reported gap
+star-wars-visions-the-ninth-jedi-01,9,2026-10-09,2026-10-15,10050643,no reported gap
+star-wars-visions-the-ninth-jedi-01,10,2026-10-16,2026-10-22,11141224,no reported gap
+star-wars-visions-the-ninth-jedi-01,11,2026-10-23,2026-10-29,12307373,no reported gap
+star-wars-visions-the-ninth-jedi-01,12,2026-10-30,2026-11-05,13458966,no reported gap
+star-wars-visions-the-ninth-jedi-01,13,2026-11-06,2026-11-09,14053073,short final interval

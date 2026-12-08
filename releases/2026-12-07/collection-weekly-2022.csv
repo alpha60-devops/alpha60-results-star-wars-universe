@@ -1,0 +1,102 @@
+sample,week,start,end,downloaders,coverage
+andor-101,1,2022-09-21,2022-09-27,2366142,no reported gap
+andor-101,2,2022-09-28,2022-10-04,3738510,no reported gap
+andor-101,3,2022-10-05,2022-10-11,4678649,no reported gap
+andor-101,4,2022-10-12,2022-10-18,5492642,no reported gap
+andor-101,5,2022-10-19,2022-10-25,6279376,no reported gap
+andor-101,6,2022-10-26,2022-11-01,6950233,no reported gap
+andor-101,7,2022-11-02,2022-11-08,7589548,no reported gap
+andor-101,8,2022-11-09,2022-11-15,8259961,no reported gap
+andor-101,9,2022-11-16,2022-11-22,8871488,no reported gap
+andor-101,10,2022-11-23,2022-11-29,9403335,no reported gap
+andor-101,11,2022-11-30,2022-12-06,9849712,no reported gap
+andor-101,12,2022-12-07,2022-12-13,10247178,no reported gap
+andor-101,13,2022-12-14,2022-12-20,10557297,sampling gap
+andor-101,14,2022-12-21,2022-12-27,10911907,no reported gap
+andor-101,15,2022-12-28,2023-01-03,11269490,no reported gap
+andor-101,16,2023-01-04,2023-01-10,11602493,no reported gap
+andor-101,17,2023-01-11,2023-01-17,11924125,no reported gap
+andor-101,18,2023-01-18,2023-01-24,12231085,no reported gap
+andor-101,19,2023-01-25,2023-01-31,12547793,no reported gap
+andor-101,20,2023-02-01,2023-02-07,12865428,no reported gap
+andor-101,21,2023-02-08,2023-02-14,13169293,no reported gap
+andor-101,22,2023-02-15,2023-02-21,13488549,sampling gap
+andor-101,23,2023-02-22,2023-02-28,13796404,no reported gap
+andor-101,24,2023-03-01,2023-03-07,14102187,no reported gap
+andor-101,25,2023-03-08,2023-03-14,14417671,no reported gap
+andor-101,26,2023-03-15,2023-03-21,14734586,no reported gap
+andor-112-2022,1,2022-11-23,2022-11-29,806296,no reported gap
+andor-112-2022,2,2022-11-30,2022-12-06,1341343,no reported gap
+andor-112-2022,3,2022-12-07,2022-12-13,1767724,no reported gap
+andor-112-2022,4,2022-12-14,2022-12-20,2118823,no reported gap
+andor-112-2022,5,2022-12-21,2022-12-27,2392400,sampling gap
+andor-112-2022,6,2022-12-28,2023-01-03,2555969,sampling gap
+andor-112-2022,7,2023-01-04,2023-01-10,2863768,no reported gap
+andor-112-2022,8,2023-01-11,2023-01-17,3076051,sampling gap
+andor-112-2022,9,2023-01-18,2023-01-24,3355525,no reported gap
+andor-112-2022,10,2023-01-25,2023-01-31,3632977,no reported gap
+andor-112-2022,11,2023-02-01,2023-02-07,3720210,sampling gap
+andor-112-2022,12,2023-02-08,2023-02-14,3918495,sampling gap
+andor-112-2022,13,2023-02-15,2023-02-21,4162553,no reported gap
+andor-112-2022,14,2023-02-22,2023-02-28,4401002,no reported gap
+andor-112-2022,15,2023-03-01,2023-03-07,4636363,no reported gap
+book-of-boba-fett-107,1,2022-02-09,2022-02-15,1764678,no reported gap
+book-of-boba-fett-107,2,2022-02-16,2022-02-22,2751598,no reported gap
+book-of-boba-fett-107,3,2022-02-23,2022-03-01,3434334,no reported gap
+book-of-boba-fett-107,4,2022-03-02,2022-03-08,4020368,no reported gap
+book-of-boba-fett-107,5,2022-03-09,2022-03-15,4575824,no reported gap
+book-of-boba-fett-107,6,2022-03-16,2022-03-22,5063112,no reported gap
+book-of-boba-fett-107,7,2022-03-23,2022-03-29,5506887,sampling gap
+book-of-boba-fett-107,8,2022-03-30,2022-04-05,5967776,no reported gap
+book-of-boba-fett-107,9,2022-04-06,2022-04-12,6402178,no reported gap
+book-of-boba-fett-107,10,2022-04-13,2022-04-19,6802758,no reported gap
+book-of-boba-fett-107,11,2022-04-20,2022-04-26,7161242,no reported gap
+obi-wan-kenobi-101,1,2022-05-27,2022-06-02,4309742,no reported gap
+obi-wan-kenobi-101,2,2022-06-03,2022-06-09,6104612,no reported gap
+obi-wan-kenobi-101,3,2022-06-10,2022-06-16,7293128,no reported gap
+obi-wan-kenobi-101,4,2022-06-17,2022-06-23,8349877,no reported gap
+obi-wan-kenobi-101,5,2022-06-24,2022-06-30,9218190,no reported gap
+obi-wan-kenobi-101,6,2022-07-01,2022-07-07,9898795,no reported gap
+obi-wan-kenobi-101,7,2022-07-08,2022-07-14,10489202,no reported gap
+obi-wan-kenobi-101,8,2022-07-15,2022-07-21,10998687,no reported gap
+obi-wan-kenobi-101,9,2022-07-22,2022-07-28,11464969,no reported gap
+obi-wan-kenobi-101,10,2022-07-29,2022-08-04,11911859,no reported gap
+obi-wan-kenobi-101,11,2022-08-05,2022-08-11,12301787,no reported gap
+obi-wan-kenobi-101,12,2022-08-12,2022-08-18,12645618,no reported gap
+obi-wan-kenobi-101,13,2022-08-19,2022-08-25,12995204,no reported gap
+obi-wan-kenobi-101,14,2022-08-26,2022-09-01,13313330,no reported gap
+obi-wan-kenobi-101,15,2022-09-02,2022-09-08,13622965,no reported gap
+obi-wan-kenobi-101,16,2022-09-09,2022-09-15,13933118,no reported gap
+obi-wan-kenobi-101,17,2022-09-16,2022-09-22,14232155,no reported gap
+obi-wan-kenobi-101,18,2022-09-23,2022-09-29,14514353,no reported gap
+obi-wan-kenobi-106,1,2022-06-22,2022-06-28,2387772,sampling gap
+obi-wan-kenobi-106,2,2022-06-29,2022-07-05,3407746,no reported gap
+obi-wan-kenobi-106,3,2022-07-06,2022-07-12,4163249,no reported gap
+obi-wan-kenobi-106,4,2022-07-13,2022-07-19,4784128,no reported gap
+obi-wan-kenobi-106,5,2022-07-20,2022-07-26,5311428,no reported gap
+obi-wan-kenobi-106,6,2022-07-27,2022-08-02,5782392,no reported gap
+obi-wan-kenobi-106,7,2022-08-03,2022-08-09,6209727,no reported gap
+obi-wan-kenobi-106,8,2022-08-10,2022-08-16,6598125,no reported gap
+obi-wan-kenobi-106,9,2022-08-17,2022-08-23,6987609,sampling gap
+obi-wan-kenobi-106,10,2022-08-24,2022-08-30,7358202,no reported gap
+obi-wan-kenobi-106,11,2022-08-31,2022-09-06,7707708,no reported gap
+obi-wan-kenobi-106,12,2022-09-07,2022-09-13,8079195,no reported gap
+obi-wan-kenobi-106,13,2022-09-14,2022-09-20,8426141,no reported gap
+obi-wan-kenobi-106,14,2022-09-21,2022-09-27,8775603,no reported gap
+obi-wan-kenobi-106,15,2022-09-28,2022-10-04,9114136,no reported gap
+tales-of-the-jedi-01,1,2022-10-26,2022-11-01,302014,no reported gap
+tales-of-the-jedi-01,2,2022-11-02,2022-11-08,461258,no reported gap
+tales-of-the-jedi-01,3,2022-11-09,2022-11-15,585849,no reported gap
+tales-of-the-jedi-01,4,2022-11-16,2022-11-22,697960,no reported gap
+tales-of-the-jedi-01,5,2022-11-23,2022-11-29,798820,no reported gap
+tales-of-the-jedi-01,6,2022-11-30,2022-12-06,891942,no reported gap
+tales-of-the-jedi-01,7,2022-12-07,2022-12-13,979889,no reported gap
+tales-of-the-jedi-01,8,2022-12-14,2022-12-20,1064958,no reported gap
+tales-of-the-jedi-01,9,2022-12-21,2022-12-27,1143182,no reported gap
+tales-of-the-jedi-01,10,2022-12-28,2023-01-03,1218107,no reported gap
+tales-of-the-jedi-01,11,2023-01-04,2023-01-10,1298413,no reported gap
+tales-of-the-jedi-01,12,2023-01-11,2023-01-17,1378420,no reported gap
+tales-of-the-jedi-01,13,2023-01-18,2023-01-24,1463672,no reported gap
+tales-of-the-jedi-01,14,2023-01-25,2023-01-31,1548323,no reported gap
+tales-of-the-jedi-01,15,2023-02-01,2023-02-07,1632127,no reported gap
+tales-of-the-jedi-01,16,2023-02-08,2023-02-14,1708819,no reported gap

@@ -12,7 +12,7 @@ description: "Analysis of Ahsoka, Acolyte peer-to-peer distribution."
 <div style="height: 50px;"></div>
 
 
-# Ahsoka, Ackolyte, Visions, Kenobi, etc.
+# Ahsoka, The Acolyte, Visions, Kenobi, etc.
 <div style="height: 50px;"></div>
 
 ## Graphs

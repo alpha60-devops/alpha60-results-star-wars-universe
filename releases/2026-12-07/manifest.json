@@ -1,0 +1,994 @@
+{
+  "schema": "alpha60-collection-results/1",
+  "id": "star-wars-universe",
+  "title": "Star Wars Universe",
+  "aliases": [
+    "Star Wars",
+    "SWU"
+  ],
+  "release": "2026-12-07",
+  "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+  "scope": "Sampled Star Wars streaming series and specials, including animation.",
+  "homepage": "https://alpha60-devops.github.io/alpha60-results-star-wars-universe/",
+  "study": "docs/andor.html#weekly-comparison",
+  "roster_revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+  "membership_note": "The original roster listed 24 keys. Its Acolyte finale key covers two archived sampling windows. The Ninth Jedi joins this edition from the 2026 annual roster. The theatrical film The Mandalorian and Grogu is linked as related viewing outside the streaming-series and specials selection.",
+  "related": [
+    {
+      "key": "mandalorian-and-grogu",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/mandalorian-and-grogu-sample-cache-audit.html",
+      "decision": "Theatrical feature. Outside the streaming-series and specials roster."
+    }
+  ],
+  "sample_count": 26,
+  "weekly_observations": 461,
+  "start": "2019-11-12",
+  "end": "2026-11-09",
+  "samples": [
+    {
+      "sample": "acolyte-101",
+      "annual_key": "acolyte-101",
+      "title": "The Acolyte",
+      "start": "2024-06-05",
+      "end": "2024-12-03",
+      "source_year": 2024,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-101-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/acolyte-101-cumulative.json",
+        "sha256": "1710017a7705111de3fb5cb2e2a7f2d1e88e6d47031f365ccedabb953947ad86",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/acolyte-101-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2024",
+        "revision": "57007e589fef15fce09d558f902c7340a7d32dec",
+        "path": "data/json/acolyte-101-week.json",
+        "sha256": "f8a847176aa91e9b7e6feb3c990e414779b0a6178e505f4d3ba1324821674ce4",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2024/57007e589fef15fce09d558f902c7340a7d32dec/data/json/acolyte-101-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2024",
+        "revision": "57007e589fef15fce09d558f902c7340a7d32dec",
+        "path": "docs/itemized/acolyte-101-sample-cache-audit.md",
+        "sha256": "223cff855162fa04ffa83d279eba3aee0a5693ec93f1fe164d020e46258639b6",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2024/57007e589fef15fce09d558f902c7340a7d32dec/docs/itemized/acolyte-101-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "acolyte-107-2024",
+      "annual_key": "acolyte-107",
+      "title": "The Acolyte",
+      "start": "2024-07-10",
+      "end": "2025-01-07",
+      "source_year": null,
+      "audit_url": null,
+      "related_audits": [
+        {
+          "title": "The Acolyte",
+          "key": "acolyte-107",
+          "year": 2026,
+          "sample_start": "2026-05-04",
+          "sample_end": "2026-08-25",
+          "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/acolyte-107-sample-cache-audit.html"
+        },
+        {
+          "title": "The Acolyte",
+          "key": "acolyte-107",
+          "year": 2024,
+          "sample_start": "2026-05-04",
+          "sample_end": "2026-07-26",
+          "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-107-sample-cache-audit.html"
+        }
+      ],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/acolyte-107-2024-cumulative.json",
+        "sha256": "60ee99c21beabdce1ce3211ab873f447c0689c93d69d48863940b5c62118187a",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/acolyte-107-2024-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/acolyte-107-2024-week.json",
+        "sha256": "3ec0f4a8b1c416639baadb49a08585c8bbd8969ca6e80aa21ca2cca3fe4089c1",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/acolyte-107-2024-week.json"
+      },
+      "audit_source": null,
+      "observed_weeks": 26
+    },
+    {
+      "sample": "acolyte-107-2026",
+      "annual_key": "acolyte-107",
+      "title": "The Acolyte",
+      "start": "2026-05-04",
+      "end": "2026-06-14",
+      "source_year": null,
+      "audit_url": null,
+      "related_audits": [
+        {
+          "title": "The Acolyte",
+          "key": "acolyte-107",
+          "year": 2026,
+          "sample_start": "2026-05-04",
+          "sample_end": "2026-08-25",
+          "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/acolyte-107-sample-cache-audit.html"
+        },
+        {
+          "title": "The Acolyte",
+          "key": "acolyte-107",
+          "year": 2024,
+          "sample_start": "2026-05-04",
+          "sample_end": "2026-07-26",
+          "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-107-sample-cache-audit.html"
+        }
+      ],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/acolyte-107-2026-cumulative.json",
+        "sha256": "efe7eee2c818669230733ff660dddde1257a15094e6ab2f778e6599a4fd26808",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/acolyte-107-2026-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/acolyte-107-2026-week.json",
+        "sha256": "66875b82789cae3a93a77831532a2ba5c5a8d9119788013617f095599ebb6092",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/acolyte-107-2026-week.json"
+      },
+      "audit_source": null,
+      "observed_weeks": 6
+    },
+    {
+      "sample": "ahsoka-101",
+      "annual_key": "ahsoka-101",
+      "title": "Ahsoka",
+      "start": "2023-08-23",
+      "end": "2024-02-20",
+      "source_year": 2023,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-101-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/ahsoka-101-cumulative.json",
+        "sha256": "cadbe5b0cbcb9c089fc3c87e5e61299bf2884fb8a3a67a9c0bc35d249e31a8cd",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/ahsoka-101-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "data/json/ahsoka-101-week.json",
+        "sha256": "2413215fc41b77d87769ee8e83b1af88ed996e3884bac86c9327c6c23e8cd18f",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/data/json/ahsoka-101-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "docs/itemized/ahsoka-101-sample-cache-audit.md",
+        "sha256": "2f5f7dada930cb67bfab7386e524a4eaf9558df5926685a51c8bc5a664f70efd",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/docs/itemized/ahsoka-101-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "ahsoka-108",
+      "annual_key": "ahsoka-108",
+      "title": "Ahsoka",
+      "start": "2023-10-04",
+      "end": "2024-04-02",
+      "source_year": 2023,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-108-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/ahsoka-108-cumulative.json",
+        "sha256": "176263a726332a45ba4f74f09dafa917a68448d77b9d73da91c3eb4f47dac7d6",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/ahsoka-108-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "data/json/ahsoka-108-week.json",
+        "sha256": "6a47fe7f08339b579fc40f1dac632a0e54f4eaf5ddde94616e6bfcb71f40db96",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/data/json/ahsoka-108-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "docs/itemized/ahsoka-108-sample-cache-audit.md",
+        "sha256": "19758bc2dce0e0f19835c720e82c5efee509197c18bf8e9ba183747753db42af",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/docs/itemized/ahsoka-108-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "andor-101",
+      "annual_key": "andor-101",
+      "title": "Andor",
+      "start": "2022-09-21",
+      "end": "2023-03-21",
+      "source_year": 2022,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-101-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/andor-101-cumulative.json",
+        "sha256": "28ce215d0bb853dfb78691121d3403526925362d41c9188076deebdd1b5ba722",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/andor-101-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "data/json/andor-101-week.json",
+        "sha256": "4b1fbc1c0a3fdc3bef3c79131f6766eb1d868c4057dfa7c53bd4a93acee12461",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/data/json/andor-101-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "docs/itemized/andor-101-sample-cache-audit.md",
+        "sha256": "35e82024f525ca1fa5e951980fdd2074ef7a77efb58d5541918fff5bd6b5ae81",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/docs/itemized/andor-101-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "andor-112-2022",
+      "annual_key": "andor-112",
+      "title": "Andor",
+      "start": "2022-11-23",
+      "end": "2023-03-07",
+      "source_year": 2022,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-112-sample-cache-audit.html",
+      "related_audits": [
+        {
+          "title": "Andor",
+          "key": "andor-112",
+          "year": 2025,
+          "sample_start": "2025-04-23",
+          "sample_end": "2025-08-12",
+          "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-112-sample-cache-audit.html"
+        }
+      ],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/andor-112-2022-cumulative.json",
+        "sha256": "c2c518e5f319508a6fa9590e082f29e9c70ac7c276f6247faa80b2ec026cfb49",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/andor-112-2022-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "data/json/andor-112-week.json",
+        "sha256": "3b4313de563a5b934f732148f63209835b02a48513744e5d67576e278e92d87e",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/data/json/andor-112-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "docs/itemized/andor-112-sample-cache-audit.md",
+        "sha256": "ed426a0ca3ded9532c88cba635cbcd06745cd40bda49d2d199657118d1aa3409",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/docs/itemized/andor-112-sample-cache-audit.md"
+      },
+      "observed_weeks": 15
+    },
+    {
+      "sample": "andor-112-2025",
+      "annual_key": "andor-112",
+      "title": "Andor",
+      "start": "2025-04-23",
+      "end": "2025-08-12",
+      "source_year": 2025,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-112-sample-cache-audit.html",
+      "related_audits": [
+        {
+          "title": "Andor",
+          "key": "andor-112",
+          "year": 2022,
+          "sample_start": "2022-11-23",
+          "sample_end": "2023-03-07",
+          "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-112-sample-cache-audit.html"
+        }
+      ],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/andor-112-2025-cumulative.json",
+        "sha256": "8d06bae34b291d65798751cf0284e3d480cf06df9b73d7501879f384696d153b",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/andor-112-2025-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "data/json/andor-112-week.json",
+        "sha256": "4437dba2b2810582adf4d61f4a8a43ad68b46d691d9b9380c5f632f1c41fd0e2",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/data/json/andor-112-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "docs/itemized/andor-112-sample-cache-audit.md",
+        "sha256": "d40fbe8c495ae69511d579231ba0dc28e7b5f98641216b22d7f38ce72b26fc8a",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/docs/itemized/andor-112-sample-cache-audit.md"
+      },
+      "observed_weeks": 16
+    },
+    {
+      "sample": "andor-201",
+      "annual_key": "andor-201",
+      "title": "Andor",
+      "start": "2025-04-23",
+      "end": "2025-10-27",
+      "source_year": 2025,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-201-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/andor-201-cumulative.json",
+        "sha256": "94f16fb65dcaade0b7e6c25b782ac3f4efb319739e2e5f0fe4a7213dfc47ff27",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/andor-201-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "data/json/andor-201-week.json",
+        "sha256": "5d31e1ad17371c12eb8541f5b9354dd1425882ff378c09b19fc8863167d841aa",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/data/json/andor-201-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "docs/itemized/andor-201-sample-cache-audit.md",
+        "sha256": "47166d3932a55fb2bc5808ec8c549c25615da8661f8ce4832d0eef8a69577a5f",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/docs/itemized/andor-201-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "andor-210",
+      "annual_key": "andor-210",
+      "title": "Andor",
+      "start": "2025-05-14",
+      "end": "2025-11-12",
+      "source_year": 2025,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/andor-210-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/andor-210-cumulative.json",
+        "sha256": "808463364f30109a5b70fc66338292a272f6af146390bcf378d1c20786045dad",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/andor-210-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "data/json/andor-210-week.json",
+        "sha256": "18a936da6c5d5b1cb8a48057ffc1b911af1d30d61c9d551b5e00e4f17d8ef1fe",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/data/json/andor-210-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "docs/itemized/andor-210-sample-cache-audit.md",
+        "sha256": "8c2ec5e5d3c5a9a299c13fb9f1c1fef85e511c30537d1d869dd9beaa5014a588",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/docs/itemized/andor-210-sample-cache-audit.md"
+      },
+      "observed_weeks": 27
+    },
+    {
+      "sample": "book-of-boba-fett-107",
+      "annual_key": "book-of-boba-fett-107",
+      "title": "The Book of Boba Fett",
+      "start": "2022-02-09",
+      "end": "2022-04-26",
+      "source_year": 2022,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/book-of-boba-fett-107-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/book-of-boba-fett-107-cumulative.json",
+        "sha256": "9717dfc7d9277bbe90c563780133e79242eaa795ebc9fc03d7cb82149af7c268",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/book-of-boba-fett-107-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "data/json/book-of-boba-fett-107-week.json",
+        "sha256": "de368f968a2019bd8acb4fef04fcbd1991250077f8ffa10e5ce29d27fa3fa2a9",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/data/json/book-of-boba-fett-107-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "docs/itemized/book-of-boba-fett-107-sample-cache-audit.md",
+        "sha256": "aecda8a9e021dbdeaba82688967275b30a2df15cb59643cd5433275c0c4c0ecd",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/docs/itemized/book-of-boba-fett-107-sample-cache-audit.md"
+      },
+      "observed_weeks": 11
+    },
+    {
+      "sample": "lego-star-wars-holiday-special-2020",
+      "annual_key": "lego-star-wars-holiday-special-2020",
+      "title": "Lego Star Wars Holiday Special 2020",
+      "start": "2020-11-17",
+      "end": "2020-12-28",
+      "source_year": 2020,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/lego-star-wars-holiday-special-2020-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/lego-star-wars-holiday-special-2020-cumulative.json",
+        "sha256": "3edecf690083e6c93ff3f2bc5b81ab25f3587175c9070a1120a65e3aa7bc7d51",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/lego-star-wars-holiday-special-2020-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2020",
+        "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+        "path": "data/json/lego-star-wars-holiday-special-2020-week.json",
+        "sha256": "883495dae577bc991430c8c1f8e8f1296b6bb2ccd3c023e36d02adb1774a2ffd",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2020/b787f2ea863310a71119b1d3c57e6bd8b02b9771/data/json/lego-star-wars-holiday-special-2020-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2020",
+        "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+        "path": "docs/itemized/lego-star-wars-holiday-special-2020-sample-cache-audit.md",
+        "sha256": "0d206b44a30f058b06fdcec67e2d46dc144b602b66fab35889e589e43f83eebe",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2020/b787f2ea863310a71119b1d3c57e6bd8b02b9771/docs/itemized/lego-star-wars-holiday-special-2020-sample-cache-audit.md"
+      },
+      "observed_weeks": 6
+    },
+    {
+      "sample": "mandalorian-101",
+      "annual_key": "mandalorian-101",
+      "title": "The Mandalorian",
+      "start": "2019-11-12",
+      "end": "2019-12-23",
+      "source_year": 2019,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-101-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/mandalorian-101-cumulative.json",
+        "sha256": "32bde7041d37c4cfe2a59663919b0d463df44694c7591179ae349b397d3d5a0c",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/mandalorian-101-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2019",
+        "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+        "path": "data/json/mandalorian-101-week.json",
+        "sha256": "9ea58d3f77c723cc82cd7c7f03077ed3c2d41d5b06eab5de4b40f4fb505198ef",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2019/02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1/data/json/mandalorian-101-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2019",
+        "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+        "path": "docs/itemized/mandalorian-101-sample-cache-audit.md",
+        "sha256": "e6cf10babe64201567323533a241c0f22ccb7b6054cd81e77ffac3607169c1f4",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2019/02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1/docs/itemized/mandalorian-101-sample-cache-audit.md"
+      },
+      "observed_weeks": 6
+    },
+    {
+      "sample": "mandalorian-102",
+      "annual_key": "mandalorian-102",
+      "title": "The Mandalorian",
+      "start": "2019-11-15",
+      "end": "2020-01-02",
+      "source_year": 2019,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-102-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/mandalorian-102-cumulative.json",
+        "sha256": "062d1092196ba8d3fe315dfefe87a22db71966cb583b6cb377c9d39dacacdad7",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/mandalorian-102-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2019",
+        "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+        "path": "data/json/mandalorian-102-week.json",
+        "sha256": "6d80d4f9de95cd898eb2b8f1c413611d39882bc52a4bd5932e91d5fe0e340b62",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2019/02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1/data/json/mandalorian-102-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2019",
+        "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+        "path": "docs/itemized/mandalorian-102-sample-cache-audit.md",
+        "sha256": "a307946186fe9844370d46cb9234fecf4aebc46fb5d5cb50581734c162fa339f",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2019/02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1/docs/itemized/mandalorian-102-sample-cache-audit.md"
+      },
+      "observed_weeks": 7
+    },
+    {
+      "sample": "mandalorian-108",
+      "annual_key": "mandalorian-108",
+      "title": "The Mandalorian",
+      "start": "2019-12-27",
+      "end": "2020-06-25",
+      "source_year": 2019,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/mandalorian-108-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/mandalorian-108-cumulative.json",
+        "sha256": "ac996f65b6ac550aac05666717f332672704b41770e444ea58455223839845b7",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/mandalorian-108-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2019",
+        "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+        "path": "data/json/mandalorian-108-week.json",
+        "sha256": "f79225c0eacdbe5f99a58f282987e4d3dfc92007a2c6e2973b56f33666f0d3d8",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2019/02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1/data/json/mandalorian-108-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2019",
+        "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+        "path": "docs/itemized/mandalorian-108-sample-cache-audit.md",
+        "sha256": "a8242f89875e8caa90860627a08836c9a2faf8a7477d40e2007d8780fefebb55",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2019/02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1/docs/itemized/mandalorian-108-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "mandalorian-201",
+      "annual_key": "mandalorian-201",
+      "title": "The Mandalorian",
+      "start": "2020-10-30",
+      "end": "2020-12-17",
+      "source_year": 2020,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mandalorian-201-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/mandalorian-201-cumulative.json",
+        "sha256": "b2281ca65fb06fcc1f2088e2f3d17523c3a43603fcd50da8398ce3b2e648da06",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/mandalorian-201-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2020",
+        "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+        "path": "data/json/mandalorian-201-week.json",
+        "sha256": "f34038147e8a5e15df8d6dd3709911a4216e6662cbf63def302fedf38eab884f",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2020/b787f2ea863310a71119b1d3c57e6bd8b02b9771/data/json/mandalorian-201-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2020",
+        "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+        "path": "docs/itemized/mandalorian-201-sample-cache-audit.md",
+        "sha256": "0aaa673b770a183174395ee0235749ba55aa99f12bbf94814ffa5dcb13d5d83c",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2020/b787f2ea863310a71119b1d3c57e6bd8b02b9771/docs/itemized/mandalorian-201-sample-cache-audit.md"
+      },
+      "observed_weeks": 7
+    },
+    {
+      "sample": "mandalorian-208",
+      "annual_key": "mandalorian-208",
+      "title": "The Mandalorian",
+      "start": "2020-12-18",
+      "end": "2021-06-17",
+      "source_year": 2020,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mandalorian-208-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/mandalorian-208-cumulative.json",
+        "sha256": "3b9591dc62e8578a123848e96753ac043c76783fca7f0ea18622647ff64523ce",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/mandalorian-208-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2020",
+        "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+        "path": "data/json/mandalorian-208-week.json",
+        "sha256": "66a791e1de204aa13e39c063a8b6a3c3dede1c2cd54ccc9f96526a52f702fb1a",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2020/b787f2ea863310a71119b1d3c57e6bd8b02b9771/data/json/mandalorian-208-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2020",
+        "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+        "path": "docs/itemized/mandalorian-208-sample-cache-audit.md",
+        "sha256": "7e3178808671becb51a4af87bcdfd2e9d0e3efe49674ff0f818851dff2b00738",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2020/b787f2ea863310a71119b1d3c57e6bd8b02b9771/docs/itemized/mandalorian-208-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "mandalorian-301",
+      "annual_key": "mandalorian-301",
+      "title": "The Mandalorian",
+      "start": "2023-03-01",
+      "end": "2023-08-29",
+      "source_year": 2023,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/mandalorian-301-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/mandalorian-301-cumulative.json",
+        "sha256": "7288689d79f79406ab9e03b8b94440ce1687e6c2b7be986c74555279f7fafccc",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/mandalorian-301-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "data/json/mandalorian-301-week.json",
+        "sha256": "67ae6773a5b155e5fefae006ab47dcef87ade915aad30de81bbc324c3e1c9f53",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/data/json/mandalorian-301-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "docs/itemized/mandalorian-301-sample-cache-audit.md",
+        "sha256": "87c97dd5eade8d303bc4f62b7f7b4084cb74ccc491b7521a4bda8a4faef30a64",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/docs/itemized/mandalorian-301-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "mandalorian-308",
+      "annual_key": "mandalorian-308",
+      "title": "The Mandalorian",
+      "start": "2023-04-19",
+      "end": "2023-08-01",
+      "source_year": 2023,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/mandalorian-308-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/mandalorian-308-cumulative.json",
+        "sha256": "591f57fc0982365323f69e731908e27e9ad79a240f4207740bb0b904b0cc5c90",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/mandalorian-308-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "data/json/mandalorian-308-week.json",
+        "sha256": "4e613d6ca4660a0611b3cbe62ae9ff0e603d21a922b060a02e958be92206fab8",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/data/json/mandalorian-308-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2023",
+        "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+        "path": "docs/itemized/mandalorian-308-sample-cache-audit.md",
+        "sha256": "125da06ed01479580dff21708d57719de7d7d7a20604bfcc38461a8505b02d7c",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2023/c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24/docs/itemized/mandalorian-308-sample-cache-audit.md"
+      },
+      "observed_weeks": 15
+    },
+    {
+      "sample": "maul-shadow-lord-101",
+      "annual_key": "maul-shadow-lord-101",
+      "title": "Star Wars: Maul - Shadow Lord",
+      "start": "2026-04-07",
+      "end": "2026-06-22",
+      "source_year": null,
+      "audit_url": null,
+      "related_audits": [
+        {
+          "title": "Star Wars: Maul - Shadow Lord",
+          "key": "maul-shadow-lord-101",
+          "year": 2026,
+          "sample_start": "2026-04-06",
+          "sample_end": "2026-09-28",
+          "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/maul-shadow-lord-101-sample-cache-audit.html"
+        }
+      ],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/maul-shadow-lord-101-cumulative.json",
+        "sha256": "aa79dd6ef0baedff196c9b9a4175f474b1a93a32f2660c52be9b168e00e4b1c2",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/maul-shadow-lord-101-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/maul-shadow-lord-101-week.json",
+        "sha256": "0d10eb9c7ab08123666340b3b5252f695685cf8ca5d4b7567dbba28a30bca049",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/maul-shadow-lord-101-week.json"
+      },
+      "audit_source": null,
+      "observed_weeks": 11
+    },
+    {
+      "sample": "obi-wan-kenobi-101",
+      "annual_key": "obi-wan-kenobi-101",
+      "title": "Obi-Wan Kenobi",
+      "start": "2022-05-27",
+      "end": "2022-09-29",
+      "source_year": 2022,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/obi-wan-kenobi-101-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/obi-wan-kenobi-101-cumulative.json",
+        "sha256": "b91442cda45859ebcd4f8f8c894059d5d157c7cf4688462a5e8e8ea30fe2c941",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/obi-wan-kenobi-101-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "data/json/obi-wan-kenobi-101-week.json",
+        "sha256": "8ad57902110188798c53c88ef2cd4e840fd6c7b2923b785b9ac49d3b8a6a4dbe",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/data/json/obi-wan-kenobi-101-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "docs/itemized/obi-wan-kenobi-101-sample-cache-audit.md",
+        "sha256": "36a6ab0b91172d9718bbeb59c1129ea3d185796edc6cf4f6a67907bc3812cc91",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/docs/itemized/obi-wan-kenobi-101-sample-cache-audit.md"
+      },
+      "observed_weeks": 18
+    },
+    {
+      "sample": "obi-wan-kenobi-106",
+      "annual_key": "obi-wan-kenobi-106",
+      "title": "Obi-Wan Kenobi",
+      "start": "2022-06-22",
+      "end": "2022-10-04",
+      "source_year": 2022,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/obi-wan-kenobi-106-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/obi-wan-kenobi-106-cumulative.json",
+        "sha256": "243bbd04e92af0db83861c169a0f0bbe9486048502d007f0fc12ef70a9d656f0",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/obi-wan-kenobi-106-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "data/json/obi-wan-kenobi-106-week.json",
+        "sha256": "d80d732161f4c6b7bda84126a2a6d57d80e73dd45d7091d0a1aea85eaf4c25ff",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/data/json/obi-wan-kenobi-106-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "docs/itemized/obi-wan-kenobi-106-sample-cache-audit.md",
+        "sha256": "12cff19f3c62f179f31e61a5344ae6da15e31a02fafa4eaf0c9f2609e02e01b1",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/docs/itemized/obi-wan-kenobi-106-sample-cache-audit.md"
+      },
+      "observed_weeks": 15
+    },
+    {
+      "sample": "star-wars-visions-01",
+      "annual_key": "star-wars-visions-01",
+      "title": "Star Wars: Visions",
+      "start": "2021-09-22",
+      "end": "2021-12-08",
+      "source_year": 2021,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/star-wars-visions-01-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/star-wars-visions-01-cumulative.json",
+        "sha256": "f88ffbf1be0ecdac1579449604312a3183bedf4fa8f5bb58fcc892b2d2f15153",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/star-wars-visions-01-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2021",
+        "revision": "0771af164ae850b44e30aacbf5f2461f428d8362",
+        "path": "data/json/star-wars-visions-01-week.json",
+        "sha256": "f4db5f3f2b092937ae8a1d549194ee5b16028bdb5450c5465ae90ad62d2129d5",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2021/0771af164ae850b44e30aacbf5f2461f428d8362/data/json/star-wars-visions-01-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2021",
+        "revision": "0771af164ae850b44e30aacbf5f2461f428d8362",
+        "path": "docs/itemized/star-wars-visions-01-sample-cache-audit.md",
+        "sha256": "bd9077f905dc8c71fe8067d1dcbae5f9357f11ef4f97bd3711fe3ff89e94bf42",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2021/0771af164ae850b44e30aacbf5f2461f428d8362/docs/itemized/star-wars-visions-01-sample-cache-audit.md"
+      },
+      "observed_weeks": 12
+    },
+    {
+      "sample": "star-wars-visions-03",
+      "annual_key": "star-wars-visions-03",
+      "title": "Star Wars: Visions",
+      "start": "2025-10-29",
+      "end": "2026-04-28",
+      "source_year": 2025,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/star-wars-visions-03-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/star-wars-visions-03-cumulative.json",
+        "sha256": "480df9a375417d76f9a96a090dfd1d749cf74be702a78324c976129a96f35b0f",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/star-wars-visions-03-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "data/json/star-wars-visions-03-week.json",
+        "sha256": "98338f0cf23b959333179922daecbf47b78185942b107e028779c6fce202d2f0",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/data/json/star-wars-visions-03-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2025",
+        "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+        "path": "docs/itemized/star-wars-visions-03-sample-cache-audit.md",
+        "sha256": "354a3cec8a805ac4054b5fde917eae076a54e4fe1ca9e621e82ce13243c69f31",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/docs/itemized/star-wars-visions-03-sample-cache-audit.md"
+      },
+      "observed_weeks": 26
+    },
+    {
+      "sample": "tales-of-the-jedi-01",
+      "annual_key": "tales-of-the-jedi-01",
+      "title": "Star Wars: Tales of the Jedi",
+      "start": "2022-10-26",
+      "end": "2023-02-14",
+      "source_year": 2022,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/tales-of-the-jedi-01-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-star-wars-universe",
+        "revision": "7ad252d058ba5a85f5756a188ccdea04f26b00ad",
+        "path": "data/tales-of-the-jedi-01-cumulative.json",
+        "sha256": "fec1587ba7e1aa4d51d4d317a79c884a375f640099076ef7f34525599b1fa091",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-star-wars-universe/7ad252d058ba5a85f5756a188ccdea04f26b00ad/data/tales-of-the-jedi-01-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "data/json/tales-of-the-jedi-01-week.json",
+        "sha256": "7c2ec05935bac6fd8b0ff39caa0de4fa603029e0a45341f9a762635d506f6077",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/data/json/tales-of-the-jedi-01-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2022",
+        "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+        "path": "docs/itemized/tales-of-the-jedi-01-sample-cache-audit.md",
+        "sha256": "2a4768f1f27a037be7e20865fdd7a160e0437adbbc113b20ac1e8579bac72798",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/docs/itemized/tales-of-the-jedi-01-sample-cache-audit.md"
+      },
+      "observed_weeks": 16
+    },
+    {
+      "sample": "star-wars-visions-the-ninth-jedi-01",
+      "annual_key": "star-wars-visions-the-ninth-jedi-01",
+      "title": "Star Wars: Visions Presents — The Ninth Jedi",
+      "start": "2026-08-14",
+      "end": "2026-11-09",
+      "source_year": 2026,
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/star-wars-visions-the-ninth-jedi-01-sample-cache-audit.html",
+      "related_audits": [],
+      "cumulative": {
+        "repository": "alpha60-devops/alpha60-results-2026",
+        "revision": "d1f08c505b62648b7d2dd7d1d98fd35935506c2c",
+        "path": "data/json/star-wars-visions-the-ninth-jedi-01-cumulative.json",
+        "sha256": "663e3eddd1e35e63a54b620096f43f3d2026449ddb8de6f621566c9026cc55b9",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2026/d1f08c505b62648b7d2dd7d1d98fd35935506c2c/data/json/star-wars-visions-the-ninth-jedi-01-cumulative.json"
+      },
+      "weekly": {
+        "repository": "alpha60-devops/alpha60-results-2026",
+        "revision": "d1f08c505b62648b7d2dd7d1d98fd35935506c2c",
+        "path": "data/json/star-wars-visions-the-ninth-jedi-01-week.json",
+        "sha256": "cb3c334f6fbe4f04be3d013c51393b62dfc14d72124c2f2216b02c185d9dbafd",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2026/d1f08c505b62648b7d2dd7d1d98fd35935506c2c/data/json/star-wars-visions-the-ninth-jedi-01-week.json"
+      },
+      "audit_source": {
+        "repository": "alpha60-devops/alpha60-results-2026",
+        "revision": "d1f08c505b62648b7d2dd7d1d98fd35935506c2c",
+        "path": "docs/itemized/star-wars-visions-the-ninth-jedi-01-sample-cache-audit.md",
+        "sha256": "d45d772b3a5df408198d25bdb9abe8151ddfab2d55da06022f06f0d01663108d",
+        "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2026/d1f08c505b62648b7d2dd7d1d98fd35935506c2c/docs/itemized/star-wars-visions-the-ninth-jedi-01-sample-cache-audit.md"
+      },
+      "observed_weeks": 13
+    }
+  ],
+  "paired_samples": [
+    "andor-112-2022",
+    "andor-112-2025"
+  ],
+  "geographic_sources": {
+    "andor-112-2022": {
+      "repository": "alpha60-devops/alpha60-results-2022",
+      "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+      "path": "data/geojson.cumulative/andor-112-cumulative-aggregate.geojson.gz",
+      "sha256": "5da20583615573679d1ecb8c24c70f2afd9263fc6a2107eab662ea33e3c920c0",
+      "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2022/2de33a73ef7c723173343ebe9c607f0e11d5569b/data/geojson.cumulative/andor-112-cumulative-aggregate.geojson.gz"
+    },
+    "andor-112-2025": {
+      "repository": "alpha60-devops/alpha60-results-2025",
+      "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+      "path": "data/geojson.cumulative/andor-112-cumulative-aggregate.geojson.gz",
+      "sha256": "bffba6eb5a57bd26cfaee4407574d50b2c73f030ea9fceb98daab2ff3696553e",
+      "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-results-2025/c8288408a587bc500b241b544e2318c33e9fcfaf/data/geojson.cumulative/andor-112-cumulative-aggregate.geojson.gz"
+    }
+  },
+  "geographic_features": {
+    "andor-112-2022": 17370,
+    "andor-112-2025": 24312
+  },
+  "map_boundaries": {
+    "repository": "alpha60-devops/alpha60-asian-american-media",
+    "revision": "3fc1cf1f9c6bf1c0def1f055bbbf7de8c9c0b53b",
+    "path": "resources/stage4-vendor/world.geojson",
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+    "url": "https://raw.githubusercontent.com/alpha60-devops/alpha60-asian-american-media/3fc1cf1f9c6bf1c0def1f055bbbf7de8c9c0b53b/resources/stage4-vendor/world.geojson"
+  },
+  "renderer": {
+    "library": "Izzi",
+    "default_layout": "izzi-standard",
+    "reference": "https://alpha60-devops.github.io/alpha60-results-animation/docs/disney_plus.html",
+    "interaction": "izzi-weekly-graph-hover.js",
+    "commit": "c9c7723b994518061f2352694b23b7e5470feb6a",
+    "line_graph_header_sha256": "e55b47d3c51ff635cee5567deab6139f382ea89b9c8d3b06e527eb69e9fe5ca4",
+    "renderer_sha256": "223197f838998dda0fe05eb326dac9922dba4d1d4831758283359a9f9553e20b",
+    "wrapper_sha256": "01d7b85d180cc6d499763f9f7395f9559567d3d56d085c31c249eda62784291a",
+    "interaction_sha256": "4d1de79b63ca61095b9abfa296d0c65ccb9a9de9722d98c05f2264a79f756ce2",
+    "functions": [
+      "svg::make_line_graph",
+      "svg::make_line_graph_annotations",
+      "svg::transform_to_graph_points",
+      "svg::make_marker_instance"
+    ]
+  },
+  "generator_repository": "bdekoz/alpha60",
+  "generator_revision": "f8ffbc59485dfbf420528c62fc2dd90201631e0f",
+  "generator_sha256": {
+    "build-collection-results.py": "19dae120c34f8b6572d2d501a764194820de4142a9c9eec5ca701d843564f0b3",
+    "collection_result_inputs.py": "09e9d695994573737e0d24977b932f31819d0efaa85ca0e0ec521b5317f3b81d",
+    "collection_country_maps.py": "e40a3319e21a523948ed56b83e49762db0d07dfede963e7c1d11f5761f995ef8",
+    "izzi-weekly-graphs.cc": "223197f838998dda0fe05eb326dac9922dba4d1d4831758283359a9f9553e20b",
+    "izzi_weekly_graphs.py": "01d7b85d180cc6d499763f9f7395f9559567d3d56d085c31c249eda62784291a",
+    "izzi-weekly-graph-hover.js": "4d1de79b63ca61095b9abfa296d0c65ccb9a9de9722d98c05f2264a79f756ce2",
+    "collection-results.css": "c96e46f72f20f96ed64486ea5db85c5bac749b87880d46707146d305122ba2b4",
+    "annual_results_graph.py": "50b9c8fd01ee0cd0bfd90a8b5010c7ce6a36eba2426728eb18e246e41df706da",
+    "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410"
+  },
+  "files": {
+    "andor-112-2022-country-share.svg": "71b5346d96c774c1052b697c77d76f6c6a5563bf75aea66c4557feeb6011af97",
+    "andor-112-2025-country-share.svg": "642f1fead650f8a8316e9c8a40cbb0931bc0896808ebdc7af36b24842b89e678",
+    "annual-audits.json": "3c0d36ebd0ac281cd31c97f2d012547fef3c12260ee2aa96fbac65c289ae38ab",
+    "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
+    "collection-results.css": "c96e46f72f20f96ed64486ea5db85c5bac749b87880d46707146d305122ba2b4",
+    "collection-weekly-2019.csv": "e610a6a6f7a11e56b6cd27c0b251821d31a9b1a90d8f2733228f526bd27077a4",
+    "collection-weekly-2019.svg": "58e6b4319923844ab9b16932fe618a8e1172654c0c18c936f58b49728753abef",
+    "collection-weekly-2020.csv": "b5b0db4c3263433696dbcf9c08624441670499f179bfda977ba0309a0f17e349",
+    "collection-weekly-2020.svg": "71b26389c89b3012cc198e16a07d2f09906a82a6ee06a8d431d3269293bc9d39",
+    "collection-weekly-2021.csv": "cc24edcb1b76ae11a5986f4b4e61eb5916b1180547a669a1906ee5a112d0e466",
+    "collection-weekly-2021.svg": "6f24fce4fcf46a28a8a6dc293ee2535a996f20f42ba49e458aa9c08910925eec",
+    "collection-weekly-2022.csv": "541c378941233acdee55746a1f7dc60d1fae81dfc52c420f1cbad2ca3da43978",
+    "collection-weekly-2022.svg": "e58b1cf2eae7e56062e0c3af2c166f3f2036abd128850fc58b433be116c31d92",
+    "collection-weekly-2023.csv": "9e0c420d0edc12c098e1ca51f2712754c461a2f0035aaf884974a23ad38bf631",
+    "collection-weekly-2023.svg": "97c0756258365e14061d54f4239db1a675002e5e6722e6bd4d83cfcc582369f7",
+    "collection-weekly-2024.csv": "f2311ea70a239cd92efe2d6a6d85e80862a99a0cedf7b751c0bc5f9fc43dd8a7",
+    "collection-weekly-2024.svg": "fed008539db6b1a28bf98a53697a6f7c2b6303ed573f84aa8298f18a39f40232",
+    "collection-weekly-2025.csv": "448fe4c53e71406f849ad4a38a7b29415a12ddb055d51ba0eea51adc7da7df98",
+    "collection-weekly-2025.svg": "71c3fae5df3eb4efa6210ef7cbd539269cde312747ea825d3d0f417d8530049d",
+    "collection-weekly-2026.csv": "97eefca63e06f2edcef5cd63759d721706b4cb171105f2a9fcb825d38db230aa",
+    "collection-weekly-2026.svg": "a42fc70feddd11d7e6f11bdcf612be7f7469558580ba787eb2b59d98ccc660f6",
+    "countries.csv": "2b85b9ece3eb1569d24d1433723835bf65ff0cdce57082ee83611e63b8997570",
+    "featured-weekly.csv": "6806d9e37756046d43f58ec8364f4e552e0e46d4e4fc9ed2794fef5f6e25c10f",
+    "featured-weekly.svg": "5b8c57f7c46f7dd33de9b291eb0c6055582e637fc932df7ee18f2e25f3acffe0",
+    "izzi-weekly-graph-hover.js": "4d1de79b63ca61095b9abfa296d0c65ccb9a9de9722d98c05f2264a79f756ce2",
+    "roster.csv": "ba15245903d2aca72c5cb96e538e8b727c6b6d86d20cb7b71876636201192afd",
+    "weekly.csv": "fb3d4ec38b322301f31ce02d49eec61fb13d72bd6b5d5fcffe40a70c4349abc2"
+  }
+}

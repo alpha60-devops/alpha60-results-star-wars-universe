@@ -1,0 +1,462 @@
+sample,week,start,end,downloaders,coverage
+acolyte-101,1,2024-06-05,2024-06-11,2431982,no reported gap
+acolyte-101,2,2024-06-12,2024-06-18,4265211,no reported gap
+acolyte-101,3,2024-06-19,2024-06-25,5826379,no reported gap
+acolyte-101,4,2024-06-26,2024-07-02,7328681,no reported gap
+acolyte-101,5,2024-07-03,2024-07-09,8789654,no reported gap
+acolyte-101,6,2024-07-10,2024-07-16,10270335,no reported gap
+acolyte-101,7,2024-07-17,2024-07-23,11783918,no reported gap
+acolyte-101,8,2024-07-24,2024-07-30,13369090,no reported gap
+acolyte-101,9,2024-07-31,2024-08-06,14980646,no reported gap
+acolyte-101,10,2024-08-07,2024-08-13,16456039,no reported gap
+acolyte-101,11,2024-08-14,2024-08-20,17961738,no reported gap
+acolyte-101,12,2024-08-21,2024-08-27,19419094,no reported gap
+acolyte-101,13,2024-08-28,2024-09-03,20619671,no reported gap
+acolyte-101,14,2024-09-04,2024-09-10,21810447,no reported gap
+acolyte-101,15,2024-09-11,2024-09-17,22972976,no reported gap
+acolyte-101,16,2024-09-18,2024-09-24,24101028,no reported gap
+acolyte-101,17,2024-09-25,2024-10-01,25222542,no reported gap
+acolyte-101,18,2024-10-02,2024-10-08,26391228,no reported gap
+acolyte-101,19,2024-10-09,2024-10-15,27510956,no reported gap
+acolyte-101,20,2024-10-16,2024-10-22,28596634,no reported gap
+acolyte-101,21,2024-10-23,2024-10-29,29721804,no reported gap
+acolyte-101,22,2024-10-30,2024-11-05,30809277,no reported gap
+acolyte-101,23,2024-11-06,2024-11-12,31851473,no reported gap
+acolyte-101,24,2024-11-13,2024-11-19,32937299,no reported gap
+acolyte-101,25,2024-11-20,2024-11-26,34111561,no reported gap
+acolyte-101,26,2024-11-27,2024-12-03,35359424,no reported gap
+acolyte-107-2024,1,2024-07-10,2024-07-16,855393,coverage unverified
+acolyte-107-2024,2,2024-07-17,2024-07-23,2869558,coverage unverified
+acolyte-107-2024,3,2024-07-24,2024-07-30,4876673,coverage unverified
+acolyte-107-2024,4,2024-07-31,2024-08-06,6950606,coverage unverified
+acolyte-107-2024,5,2024-08-07,2024-08-13,8771287,coverage unverified
+acolyte-107-2024,6,2024-08-14,2024-08-20,10539788,coverage unverified
+acolyte-107-2024,7,2024-08-21,2024-08-27,12269303,coverage unverified
+acolyte-107-2024,8,2024-08-28,2024-09-03,13804254,coverage unverified
+acolyte-107-2024,9,2024-09-04,2024-09-10,15329512,coverage unverified
+acolyte-107-2024,10,2024-09-11,2024-09-17,16882884,coverage unverified
+acolyte-107-2024,11,2024-09-18,2024-09-24,18332352,coverage unverified
+acolyte-107-2024,12,2024-09-25,2024-10-01,19752043,coverage unverified
+acolyte-107-2024,13,2024-10-02,2024-10-08,21163005,coverage unverified
+acolyte-107-2024,14,2024-10-09,2024-10-15,22542327,coverage unverified
+acolyte-107-2024,15,2024-10-16,2024-10-22,23913112,coverage unverified
+acolyte-107-2024,16,2024-10-23,2024-10-29,25293035,coverage unverified
+acolyte-107-2024,17,2024-10-30,2024-11-05,26644137,coverage unverified
+acolyte-107-2024,18,2024-11-06,2024-11-12,28008712,coverage unverified
+acolyte-107-2024,19,2024-11-13,2024-11-19,29367620,coverage unverified
+acolyte-107-2024,20,2024-11-20,2024-11-26,30863218,coverage unverified
+acolyte-107-2024,21,2024-11-27,2024-12-03,32490089,coverage unverified
+acolyte-107-2024,22,2024-12-04,2024-12-10,33733182,coverage unverified
+acolyte-107-2024,23,2024-12-11,2024-12-17,35117845,coverage unverified
+acolyte-107-2024,24,2024-12-18,2024-12-24,36561263,coverage unverified
+acolyte-107-2024,25,2024-12-25,2024-12-31,38393032,coverage unverified
+acolyte-107-2024,26,2025-01-01,2025-01-07,40810913,coverage unverified
+acolyte-107-2026,1,2026-05-04,2026-05-10,2476987,coverage unverified
+acolyte-107-2026,2,2026-05-11,2026-05-17,5296686,coverage unverified
+acolyte-107-2026,3,2026-05-18,2026-05-24,8203883,coverage unverified
+acolyte-107-2026,4,2026-05-25,2026-05-31,10994803,coverage unverified
+acolyte-107-2026,5,2026-06-01,2026-06-07,13524715,coverage unverified
+acolyte-107-2026,6,2026-06-08,2026-06-14,15767791,coverage unverified
+ahsoka-101,1,2023-08-23,2023-08-29,2119457,no reported gap
+ahsoka-101,2,2023-08-30,2023-09-05,3113511,no reported gap
+ahsoka-101,3,2023-09-06,2023-09-12,4004162,no reported gap
+ahsoka-101,4,2023-09-13,2023-09-19,4735968,sampling gap
+ahsoka-101,5,2023-09-20,2023-09-26,5590753,no reported gap
+ahsoka-101,6,2023-09-27,2023-10-03,6434941,no reported gap
+ahsoka-101,7,2023-10-04,2023-10-10,7033578,sampling gap
+ahsoka-101,8,2023-10-11,2023-10-17,7683812,no reported gap
+ahsoka-101,9,2023-10-18,2023-10-24,8278562,no reported gap
+ahsoka-101,10,2023-10-25,2023-10-31,9155720,no reported gap
+ahsoka-101,11,2023-11-01,2023-11-07,10161693,no reported gap
+ahsoka-101,12,2023-11-08,2023-11-14,11122184,no reported gap
+ahsoka-101,13,2023-11-15,2023-11-21,12172981,no reported gap
+ahsoka-101,14,2023-11-22,2023-11-28,13132011,no reported gap
+ahsoka-101,15,2023-11-29,2023-12-05,14031639,no reported gap
+ahsoka-101,16,2023-12-06,2023-12-12,14916334,no reported gap
+ahsoka-101,17,2023-12-13,2023-12-19,15876391,no reported gap
+ahsoka-101,18,2023-12-20,2023-12-26,16766042,no reported gap
+ahsoka-101,19,2023-12-27,2024-01-02,17729820,no reported gap
+ahsoka-101,20,2024-01-03,2024-01-09,18795434,no reported gap
+ahsoka-101,21,2024-01-10,2024-01-16,19823619,no reported gap
+ahsoka-101,22,2024-01-17,2024-01-23,20733622,no reported gap
+ahsoka-101,23,2024-01-24,2024-01-30,21606356,no reported gap
+ahsoka-101,24,2024-01-31,2024-02-06,22559151,no reported gap
+ahsoka-101,25,2024-02-07,2024-02-13,23533361,no reported gap
+ahsoka-101,26,2024-02-14,2024-02-20,24346849,sampling gap
+ahsoka-108,1,2023-10-04,2023-10-10,1598275,no reported gap
+ahsoka-108,2,2023-10-11,2023-10-17,2409293,no reported gap
+ahsoka-108,3,2023-10-18,2023-10-24,3074488,no reported gap
+ahsoka-108,4,2023-10-25,2023-10-31,3928674,no reported gap
+ahsoka-108,5,2023-11-01,2023-11-07,4879357,no reported gap
+ahsoka-108,6,2023-11-08,2023-11-14,5832326,no reported gap
+ahsoka-108,7,2023-11-15,2023-11-21,6864105,no reported gap
+ahsoka-108,8,2023-11-22,2023-11-28,7824636,no reported gap
+ahsoka-108,9,2023-11-29,2023-12-05,8793217,no reported gap
+ahsoka-108,10,2023-12-06,2023-12-12,9684741,no reported gap
+ahsoka-108,11,2023-12-13,2023-12-19,10589125,no reported gap
+ahsoka-108,12,2023-12-20,2023-12-26,11450695,no reported gap
+ahsoka-108,13,2023-12-27,2024-01-02,12389565,no reported gap
+ahsoka-108,14,2024-01-03,2024-01-09,13357199,no reported gap
+ahsoka-108,15,2024-01-10,2024-01-16,14320285,no reported gap
+ahsoka-108,16,2024-01-17,2024-01-23,15274602,no reported gap
+ahsoka-108,17,2024-01-24,2024-01-30,16157828,no reported gap
+ahsoka-108,18,2024-01-31,2024-02-06,17058520,no reported gap
+ahsoka-108,19,2024-02-07,2024-02-13,17968850,no reported gap
+ahsoka-108,20,2024-02-14,2024-02-20,18805909,sampling gap
+ahsoka-108,21,2024-02-21,2024-02-27,19788598,no reported gap
+ahsoka-108,22,2024-02-28,2024-03-05,21090525,no reported gap
+ahsoka-108,23,2024-03-06,2024-03-12,22487982,no reported gap
+ahsoka-108,24,2024-03-13,2024-03-19,23883367,no reported gap
+ahsoka-108,25,2024-03-20,2024-03-26,25104752,no reported gap
+ahsoka-108,26,2024-03-27,2024-04-02,26053245,sampling gap
+andor-101,1,2022-09-21,2022-09-27,2366142,no reported gap
+andor-101,2,2022-09-28,2022-10-04,3738510,no reported gap
+andor-101,3,2022-10-05,2022-10-11,4678649,no reported gap
+andor-101,4,2022-10-12,2022-10-18,5492642,no reported gap
+andor-101,5,2022-10-19,2022-10-25,6279376,no reported gap
+andor-101,6,2022-10-26,2022-11-01,6950233,no reported gap
+andor-101,7,2022-11-02,2022-11-08,7589548,no reported gap
+andor-101,8,2022-11-09,2022-11-15,8259961,no reported gap
+andor-101,9,2022-11-16,2022-11-22,8871488,no reported gap
+andor-101,10,2022-11-23,2022-11-29,9403335,no reported gap
+andor-101,11,2022-11-30,2022-12-06,9849712,no reported gap
+andor-101,12,2022-12-07,2022-12-13,10247178,no reported gap
+andor-101,13,2022-12-14,2022-12-20,10557297,sampling gap
+andor-101,14,2022-12-21,2022-12-27,10911907,no reported gap
+andor-101,15,2022-12-28,2023-01-03,11269490,no reported gap
+andor-101,16,2023-01-04,2023-01-10,11602493,no reported gap
+andor-101,17,2023-01-11,2023-01-17,11924125,no reported gap
+andor-101,18,2023-01-18,2023-01-24,12231085,no reported gap
+andor-101,19,2023-01-25,2023-01-31,12547793,no reported gap
+andor-101,20,2023-02-01,2023-02-07,12865428,no reported gap
+andor-101,21,2023-02-08,2023-02-14,13169293,no reported gap
+andor-101,22,2023-02-15,2023-02-21,13488549,sampling gap
+andor-101,23,2023-02-22,2023-02-28,13796404,no reported gap
+andor-101,24,2023-03-01,2023-03-07,14102187,no reported gap
+andor-101,25,2023-03-08,2023-03-14,14417671,no reported gap
+andor-101,26,2023-03-15,2023-03-21,14734586,no reported gap
+andor-112-2022,1,2022-11-23,2022-11-29,806296,no reported gap
+andor-112-2022,2,2022-11-30,2022-12-06,1341343,no reported gap
+andor-112-2022,3,2022-12-07,2022-12-13,1767724,no reported gap
+andor-112-2022,4,2022-12-14,2022-12-20,2118823,no reported gap
+andor-112-2022,5,2022-12-21,2022-12-27,2392400,sampling gap
+andor-112-2022,6,2022-12-28,2023-01-03,2555969,sampling gap
+andor-112-2022,7,2023-01-04,2023-01-10,2863768,no reported gap
+andor-112-2022,8,2023-01-11,2023-01-17,3076051,sampling gap
+andor-112-2022,9,2023-01-18,2023-01-24,3355525,no reported gap
+andor-112-2022,10,2023-01-25,2023-01-31,3632977,no reported gap
+andor-112-2022,11,2023-02-01,2023-02-07,3720210,sampling gap
+andor-112-2022,12,2023-02-08,2023-02-14,3918495,sampling gap
+andor-112-2022,13,2023-02-15,2023-02-21,4162553,no reported gap
+andor-112-2022,14,2023-02-22,2023-02-28,4401002,no reported gap
+andor-112-2022,15,2023-03-01,2023-03-07,4636363,no reported gap
+andor-112-2025,1,2025-04-23,2025-04-29,1441667,no reported gap
+andor-112-2025,2,2025-04-30,2025-05-06,2926702,no reported gap
+andor-112-2025,3,2025-05-07,2025-05-13,4416211,no reported gap
+andor-112-2025,4,2025-05-14,2025-05-20,5890343,no reported gap
+andor-112-2025,5,2025-05-21,2025-05-27,7370285,no reported gap
+andor-112-2025,6,2025-05-28,2025-06-03,8766900,no reported gap
+andor-112-2025,7,2025-06-04,2025-06-10,10198858,no reported gap
+andor-112-2025,8,2025-06-11,2025-06-17,11695118,no reported gap
+andor-112-2025,9,2025-06-18,2025-06-24,13097376,no reported gap
+andor-112-2025,10,2025-06-25,2025-07-01,14467898,no reported gap
+andor-112-2025,11,2025-07-02,2025-07-08,15725417,no reported gap
+andor-112-2025,12,2025-07-09,2025-07-15,16944626,no reported gap
+andor-112-2025,13,2025-07-16,2025-07-22,18197260,no reported gap
+andor-112-2025,14,2025-07-23,2025-07-29,19652116,no reported gap
+andor-112-2025,15,2025-07-30,2025-08-05,21033674,no reported gap
+andor-112-2025,16,2025-08-06,2025-08-12,22457434,no reported gap
+andor-201,1,2025-04-23,2025-04-29,3054164,no reported gap
+andor-201,2,2025-04-30,2025-05-06,5724993,no reported gap
+andor-201,3,2025-05-07,2025-05-13,8113182,no reported gap
+andor-201,4,2025-05-14,2025-05-20,10358823,no reported gap
+andor-201,5,2025-05-21,2025-05-27,12638879,no reported gap
+andor-201,6,2025-05-28,2025-06-03,14823376,no reported gap
+andor-201,7,2025-06-04,2025-06-10,16936489,no reported gap
+andor-201,9,2025-06-18,2025-06-24,19060466,no reported gap
+andor-201,10,2025-06-25,2025-07-01,21151350,no reported gap
+andor-201,11,2025-07-02,2025-07-08,23006704,no reported gap
+andor-201,12,2025-07-09,2025-07-15,24932567,no reported gap
+andor-201,13,2025-07-16,2025-07-22,26780097,no reported gap
+andor-201,14,2025-07-23,2025-07-29,28942534,no reported gap
+andor-201,15,2025-07-30,2025-08-05,30981566,no reported gap
+andor-201,16,2025-08-06,2025-08-12,33012239,no reported gap
+andor-201,17,2025-08-13,2025-08-19,34843162,no reported gap
+andor-201,18,2025-08-20,2025-08-26,36492923,no reported gap
+andor-201,19,2025-08-27,2025-09-02,38228713,no reported gap
+andor-201,20,2025-09-03,2025-09-09,40098581,no reported gap
+andor-201,21,2025-09-10,2025-09-16,41956536,no reported gap
+andor-201,22,2025-09-17,2025-09-23,43800106,no reported gap
+andor-201,23,2025-09-24,2025-09-30,45827612,no reported gap
+andor-201,24,2025-10-01,2025-10-07,47849874,no reported gap
+andor-201,25,2025-10-08,2025-10-14,50118040,no reported gap
+andor-201,26,2025-10-15,2025-10-21,52273583,no reported gap
+andor-201,27,2025-10-22,2025-10-27,54179489,short final interval
+andor-210,1,2025-05-14,2025-05-20,2189432,no reported gap
+andor-210,2,2025-05-21,2025-05-27,5012054,no reported gap
+andor-210,3,2025-05-28,2025-06-03,7800901,no reported gap
+andor-210,4,2025-06-04,2025-06-10,10522502,no reported gap
+andor-210,5,2025-06-11,2025-06-17,13222454,no reported gap
+andor-210,6,2025-06-18,2025-06-24,15926324,no reported gap
+andor-210,7,2025-06-25,2025-07-01,18558963,no reported gap
+andor-210,8,2025-07-02,2025-07-08,20884165,no reported gap
+andor-210,9,2025-07-09,2025-07-15,22420923,no reported gap
+andor-210,10,2025-07-16,2025-07-22,24589133,no reported gap
+andor-210,11,2025-07-23,2025-07-29,27167716,no reported gap
+andor-210,12,2025-07-30,2025-08-05,29693396,no reported gap
+andor-210,13,2025-08-06,2025-08-12,32154907,no reported gap
+andor-210,14,2025-08-13,2025-08-19,34334638,no reported gap
+andor-210,15,2025-08-20,2025-08-26,36382384,no reported gap
+andor-210,16,2025-08-27,2025-09-02,38460153,no reported gap
+andor-210,17,2025-09-03,2025-09-09,40575654,no reported gap
+andor-210,18,2025-09-10,2025-09-16,42785822,no reported gap
+andor-210,19,2025-09-17,2025-09-23,45051457,no reported gap
+andor-210,20,2025-09-24,2025-09-30,47643382,no reported gap
+andor-210,21,2025-10-01,2025-10-07,50269592,no reported gap
+andor-210,22,2025-10-08,2025-10-14,53210005,no reported gap
+andor-210,23,2025-10-15,2025-10-21,55819360,no reported gap
+andor-210,24,2025-10-22,2025-10-28,58461338,no reported gap
+andor-210,25,2025-10-29,2025-11-04,61090964,no reported gap
+andor-210,26,2025-11-05,2025-11-11,63826590,no reported gap
+andor-210,27,2025-11-12,2025-11-12,64192966,short final interval
+book-of-boba-fett-107,1,2022-02-09,2022-02-15,1764678,no reported gap
+book-of-boba-fett-107,2,2022-02-16,2022-02-22,2751598,no reported gap
+book-of-boba-fett-107,3,2022-02-23,2022-03-01,3434334,no reported gap
+book-of-boba-fett-107,4,2022-03-02,2022-03-08,4020368,no reported gap
+book-of-boba-fett-107,5,2022-03-09,2022-03-15,4575824,no reported gap
+book-of-boba-fett-107,6,2022-03-16,2022-03-22,5063112,no reported gap
+book-of-boba-fett-107,7,2022-03-23,2022-03-29,5506887,sampling gap
+book-of-boba-fett-107,8,2022-03-30,2022-04-05,5967776,no reported gap
+book-of-boba-fett-107,9,2022-04-06,2022-04-12,6402178,no reported gap
+book-of-boba-fett-107,10,2022-04-13,2022-04-19,6802758,no reported gap
+book-of-boba-fett-107,11,2022-04-20,2022-04-26,7161242,no reported gap
+lego-star-wars-holiday-special-2020,1,2020-11-17,2020-11-23,285087,no reported gap
+lego-star-wars-holiday-special-2020,2,2020-11-24,2020-11-30,538014,no reported gap
+lego-star-wars-holiday-special-2020,3,2020-12-01,2020-12-07,788942,sampling gap
+lego-star-wars-holiday-special-2020,4,2020-12-08,2020-12-14,1082326,sampling gap
+lego-star-wars-holiday-special-2020,5,2020-12-15,2020-12-21,1371531,no reported gap
+lego-star-wars-holiday-special-2020,6,2020-12-22,2020-12-28,1577927,no reported gap
+mandalorian-101,1,2019-11-12,2019-11-18,3491448,no reported gap
+mandalorian-101,2,2019-11-19,2019-11-25,5661061,no reported gap
+mandalorian-101,3,2019-11-26,2019-12-02,7157166,no reported gap
+mandalorian-101,4,2019-12-03,2019-12-09,8579744,no reported gap
+mandalorian-101,5,2019-12-10,2019-12-16,9688714,no reported gap
+mandalorian-101,6,2019-12-17,2019-12-23,10675588,no reported gap
+mandalorian-102,1,2019-11-15,2019-11-21,3691246,no reported gap
+mandalorian-102,2,2019-11-22,2019-11-28,6113352,no reported gap
+mandalorian-102,3,2019-11-29,2019-12-05,8237447,no reported gap
+mandalorian-102,4,2019-12-06,2019-12-12,10147825,no reported gap
+mandalorian-102,5,2019-12-13,2019-12-19,11789634,no reported gap
+mandalorian-102,6,2019-12-20,2019-12-26,13133157,no reported gap
+mandalorian-102,7,2019-12-27,2020-01-02,14423951,no reported gap
+mandalorian-108,1,2019-12-27,2020-01-02,4443755,no reported gap
+mandalorian-108,2,2020-01-03,2020-01-09,7359850,no reported gap
+mandalorian-108,3,2020-01-10,2020-01-16,9850047,no reported gap
+mandalorian-108,4,2020-01-17,2020-01-23,11876350,no reported gap
+mandalorian-108,5,2020-01-24,2020-01-30,13413504,no reported gap
+mandalorian-108,6,2020-01-31,2020-02-06,14434113,no reported gap
+mandalorian-108,7,2020-02-07,2020-02-13,15404329,no reported gap
+mandalorian-108,8,2020-02-14,2020-02-20,16438545,no reported gap
+mandalorian-108,9,2020-02-21,2020-02-27,17420995,no reported gap
+mandalorian-108,10,2020-02-28,2020-03-05,18322046,no reported gap
+mandalorian-108,11,2020-03-06,2020-03-12,19165271,no reported gap
+mandalorian-108,12,2020-03-13,2020-03-19,19848251,no reported gap
+mandalorian-108,13,2020-03-20,2020-03-26,20593366,no reported gap
+mandalorian-108,14,2020-03-27,2020-04-02,21222280,no reported gap
+mandalorian-108,15,2020-04-03,2020-04-09,21953790,no reported gap
+mandalorian-108,16,2020-04-10,2020-04-16,22593581,no reported gap
+mandalorian-108,17,2020-04-17,2020-04-23,23208304,no reported gap
+mandalorian-108,18,2020-04-24,2020-04-30,23721958,no reported gap
+mandalorian-108,19,2020-05-01,2020-05-07,24260562,no reported gap
+mandalorian-108,20,2020-05-08,2020-05-14,24693984,no reported gap
+mandalorian-108,21,2020-05-15,2020-05-21,25135808,no reported gap
+mandalorian-108,22,2020-05-22,2020-05-28,25502610,no reported gap
+mandalorian-108,23,2020-05-29,2020-06-04,25822375,no reported gap
+mandalorian-108,24,2020-06-05,2020-06-11,26135093,no reported gap
+mandalorian-108,25,2020-06-12,2020-06-18,26447904,no reported gap
+mandalorian-108,26,2020-06-19,2020-06-25,26751688,no reported gap
+mandalorian-201,1,2020-10-30,2020-11-05,2209022,no reported gap
+mandalorian-201,2,2020-11-06,2020-11-12,3157698,no reported gap
+mandalorian-201,3,2020-11-13,2020-11-19,3848079,no reported gap
+mandalorian-201,4,2020-11-20,2020-11-26,4390484,no reported gap
+mandalorian-201,5,2020-11-27,2020-12-03,4917261,no reported gap
+mandalorian-201,6,2020-12-04,2020-12-10,5392046,no reported gap
+mandalorian-201,7,2020-12-11,2020-12-17,5812368,no reported gap
+mandalorian-208,1,2020-12-18,2020-12-24,4552541,no reported gap
+mandalorian-208,2,2020-12-25,2020-12-31,7559488,no reported gap
+mandalorian-208,3,2021-01-01,2021-01-07,9738479,no reported gap
+mandalorian-208,4,2021-01-08,2021-01-14,11518295,no reported gap
+mandalorian-208,5,2021-01-15,2021-01-21,12880168,no reported gap
+mandalorian-208,6,2021-01-22,2021-01-28,14179513,no reported gap
+mandalorian-208,7,2021-01-29,2021-02-04,15304124,no reported gap
+mandalorian-208,8,2021-02-05,2021-02-11,16431841,no reported gap
+mandalorian-208,9,2021-02-12,2021-02-18,17240000,no reported gap
+mandalorian-208,10,2021-02-19,2021-02-25,18076753,no reported gap
+mandalorian-208,11,2021-02-26,2021-03-04,18731462,no reported gap
+mandalorian-208,12,2021-03-05,2021-03-11,19392939,no reported gap
+mandalorian-208,13,2021-03-12,2021-03-18,20098281,no reported gap
+mandalorian-208,14,2021-03-19,2021-03-25,20729086,no reported gap
+mandalorian-208,15,2021-03-26,2021-04-01,21441057,no reported gap
+mandalorian-208,16,2021-04-02,2021-04-08,22054190,no reported gap
+mandalorian-208,17,2021-04-09,2021-04-15,22534569,no reported gap
+mandalorian-208,18,2021-04-16,2021-04-22,22948756,no reported gap
+mandalorian-208,19,2021-04-23,2021-04-29,23500372,no reported gap
+mandalorian-208,20,2021-04-30,2021-05-06,23989972,no reported gap
+mandalorian-208,21,2021-05-07,2021-05-13,24506390,no reported gap
+mandalorian-208,22,2021-05-14,2021-05-20,25029029,no reported gap
+mandalorian-208,23,2021-05-21,2021-05-27,25550757,no reported gap
+mandalorian-208,24,2021-05-28,2021-06-03,26084567,no reported gap
+mandalorian-208,25,2021-06-04,2021-06-10,26626380,no reported gap
+mandalorian-208,26,2021-06-11,2021-06-17,27126192,no reported gap
+mandalorian-301,1,2023-03-01,2023-03-07,1525628,no reported gap
+mandalorian-301,2,2023-03-08,2023-03-14,2374376,no reported gap
+mandalorian-301,3,2023-03-15,2023-03-21,2958691,no reported gap
+mandalorian-301,4,2023-03-22,2023-03-28,3463625,sampling gap
+mandalorian-301,5,2023-03-29,2023-04-04,3925105,no reported gap
+mandalorian-301,6,2023-04-05,2023-04-11,4362543,no reported gap
+mandalorian-301,7,2023-04-12,2023-04-18,4810681,no reported gap
+mandalorian-301,8,2023-04-19,2023-04-25,5224890,no reported gap
+mandalorian-301,9,2023-04-26,2023-05-02,5570281,no reported gap
+mandalorian-301,10,2023-05-03,2023-05-09,5865087,no reported gap
+mandalorian-301,11,2023-05-10,2023-05-16,6151493,no reported gap
+mandalorian-301,12,2023-05-17,2023-05-23,6416401,no reported gap
+mandalorian-301,13,2023-05-24,2023-05-30,6676275,no reported gap
+mandalorian-301,14,2023-05-31,2023-06-06,6932483,no reported gap
+mandalorian-301,15,2023-06-07,2023-06-13,7179935,no reported gap
+mandalorian-301,16,2023-06-14,2023-06-20,7443666,no reported gap
+mandalorian-301,17,2023-06-21,2023-06-27,7690785,no reported gap
+mandalorian-301,18,2023-06-28,2023-07-04,7934486,no reported gap
+mandalorian-301,19,2023-07-05,2023-07-11,8185066,no reported gap
+mandalorian-301,20,2023-07-12,2023-07-18,8432915,no reported gap
+mandalorian-301,21,2023-07-19,2023-07-25,8661996,no reported gap
+mandalorian-301,22,2023-07-26,2023-08-01,8902220,no reported gap
+mandalorian-301,23,2023-08-02,2023-08-08,9146038,no reported gap
+mandalorian-301,24,2023-08-09,2023-08-15,9377516,no reported gap
+mandalorian-301,25,2023-08-16,2023-08-22,9607417,no reported gap
+mandalorian-301,26,2023-08-23,2023-08-29,9834684,no reported gap
+mandalorian-308,1,2023-04-19,2023-04-25,1826739,sampling gap
+mandalorian-308,2,2023-04-26,2023-05-02,2680009,no reported gap
+mandalorian-308,3,2023-05-03,2023-05-09,3293630,no reported gap
+mandalorian-308,4,2023-05-10,2023-05-16,3791367,no reported gap
+mandalorian-308,5,2023-05-17,2023-05-23,4220797,sampling gap
+mandalorian-308,6,2023-05-24,2023-05-30,4632768,no reported gap
+mandalorian-308,7,2023-05-31,2023-06-06,5006655,no reported gap
+mandalorian-308,8,2023-06-07,2023-06-13,5366484,no reported gap
+mandalorian-308,9,2023-06-14,2023-06-20,5721148,no reported gap
+mandalorian-308,10,2023-06-21,2023-06-27,6043010,no reported gap
+mandalorian-308,11,2023-06-28,2023-07-04,6355027,no reported gap
+mandalorian-308,12,2023-07-05,2023-07-11,6664717,no reported gap
+mandalorian-308,13,2023-07-12,2023-07-18,6937155,sampling gap
+mandalorian-308,14,2023-07-19,2023-07-25,7209756,no reported gap
+mandalorian-308,15,2023-07-26,2023-08-01,7492789,sampling gap
+maul-shadow-lord-101,1,2026-04-07,2026-04-13,2071530,coverage unverified
+maul-shadow-lord-101,2,2026-04-14,2026-04-20,4415139,coverage unverified
+maul-shadow-lord-101,3,2026-04-21,2026-04-27,6606019,coverage unverified
+maul-shadow-lord-101,4,2026-04-28,2026-05-04,8747040,coverage unverified
+maul-shadow-lord-101,5,2026-05-05,2026-05-11,10860371,coverage unverified
+maul-shadow-lord-101,6,2026-05-12,2026-05-18,13079968,coverage unverified
+maul-shadow-lord-101,7,2026-05-19,2026-05-25,15361847,coverage unverified
+maul-shadow-lord-101,8,2026-05-26,2026-06-01,17480901,coverage unverified
+maul-shadow-lord-101,9,2026-06-02,2026-06-08,19335541,coverage unverified
+maul-shadow-lord-101,10,2026-06-09,2026-06-15,21123690,coverage unverified
+maul-shadow-lord-101,11,2026-06-16,2026-06-22,23377970,coverage unverified
+obi-wan-kenobi-101,1,2022-05-27,2022-06-02,4309742,no reported gap
+obi-wan-kenobi-101,2,2022-06-03,2022-06-09,6104612,no reported gap
+obi-wan-kenobi-101,3,2022-06-10,2022-06-16,7293128,no reported gap
+obi-wan-kenobi-101,4,2022-06-17,2022-06-23,8349877,no reported gap
+obi-wan-kenobi-101,5,2022-06-24,2022-06-30,9218190,no reported gap
+obi-wan-kenobi-101,6,2022-07-01,2022-07-07,9898795,no reported gap
+obi-wan-kenobi-101,7,2022-07-08,2022-07-14,10489202,no reported gap
+obi-wan-kenobi-101,8,2022-07-15,2022-07-21,10998687,no reported gap
+obi-wan-kenobi-101,9,2022-07-22,2022-07-28,11464969,no reported gap
+obi-wan-kenobi-101,10,2022-07-29,2022-08-04,11911859,no reported gap
+obi-wan-kenobi-101,11,2022-08-05,2022-08-11,12301787,no reported gap
+obi-wan-kenobi-101,12,2022-08-12,2022-08-18,12645618,no reported gap
+obi-wan-kenobi-101,13,2022-08-19,2022-08-25,12995204,no reported gap
+obi-wan-kenobi-101,14,2022-08-26,2022-09-01,13313330,no reported gap
+obi-wan-kenobi-101,15,2022-09-02,2022-09-08,13622965,no reported gap
+obi-wan-kenobi-101,16,2022-09-09,2022-09-15,13933118,no reported gap
+obi-wan-kenobi-101,17,2022-09-16,2022-09-22,14232155,no reported gap
+obi-wan-kenobi-101,18,2022-09-23,2022-09-29,14514353,no reported gap
+obi-wan-kenobi-106,1,2022-06-22,2022-06-28,2387772,sampling gap
+obi-wan-kenobi-106,2,2022-06-29,2022-07-05,3407746,no reported gap
+obi-wan-kenobi-106,3,2022-07-06,2022-07-12,4163249,no reported gap
+obi-wan-kenobi-106,4,2022-07-13,2022-07-19,4784128,no reported gap
+obi-wan-kenobi-106,5,2022-07-20,2022-07-26,5311428,no reported gap
+obi-wan-kenobi-106,6,2022-07-27,2022-08-02,5782392,no reported gap
+obi-wan-kenobi-106,7,2022-08-03,2022-08-09,6209727,no reported gap
+obi-wan-kenobi-106,8,2022-08-10,2022-08-16,6598125,no reported gap
+obi-wan-kenobi-106,9,2022-08-17,2022-08-23,6987609,sampling gap
+obi-wan-kenobi-106,10,2022-08-24,2022-08-30,7358202,no reported gap
+obi-wan-kenobi-106,11,2022-08-31,2022-09-06,7707708,no reported gap
+obi-wan-kenobi-106,12,2022-09-07,2022-09-13,8079195,no reported gap
+obi-wan-kenobi-106,13,2022-09-14,2022-09-20,8426141,no reported gap
+obi-wan-kenobi-106,14,2022-09-21,2022-09-27,8775603,no reported gap
+obi-wan-kenobi-106,15,2022-09-28,2022-10-04,9114136,no reported gap
+star-wars-visions-01,1,2021-09-22,2021-09-28,442561,no reported gap
+star-wars-visions-01,2,2021-09-29,2021-10-05,718594,no reported gap
+star-wars-visions-01,3,2021-10-06,2021-10-12,950044,no reported gap
+star-wars-visions-01,4,2021-10-13,2021-10-19,1148148,no reported gap
+star-wars-visions-01,5,2021-10-20,2021-10-26,1335906,no reported gap
+star-wars-visions-01,6,2021-10-27,2021-11-02,1541393,no reported gap
+star-wars-visions-01,7,2021-11-03,2021-11-09,1742376,no reported gap
+star-wars-visions-01,8,2021-11-10,2021-11-16,1917127,no reported gap
+star-wars-visions-01,9,2021-11-17,2021-11-23,2081493,no reported gap
+star-wars-visions-01,10,2021-11-24,2021-11-30,2259624,no reported gap
+star-wars-visions-01,11,2021-12-01,2021-12-07,2425663,no reported gap
+star-wars-visions-01,12,2021-12-08,2021-12-08,2449889,short final interval
+star-wars-visions-03,1,2025-10-29,2025-11-04,1117312,no reported gap
+star-wars-visions-03,2,2025-11-05,2025-11-11,2766280,no reported gap
+star-wars-visions-03,3,2025-11-12,2025-11-18,4650560,no reported gap
+star-wars-visions-03,4,2025-11-19,2025-11-25,6700306,no reported gap
+star-wars-visions-03,5,2025-11-26,2025-12-02,8906793,no reported gap
+star-wars-visions-03,6,2025-12-03,2025-12-09,11326965,no reported gap
+star-wars-visions-03,7,2025-12-10,2025-12-16,13829717,no reported gap
+star-wars-visions-03,8,2025-12-17,2025-12-23,15961130,no reported gap
+star-wars-visions-03,9,2025-12-24,2025-12-30,18148777,no reported gap
+star-wars-visions-03,10,2025-12-31,2026-01-06,20634828,no reported gap
+star-wars-visions-03,11,2026-01-07,2026-01-13,23131579,no reported gap
+star-wars-visions-03,12,2026-01-14,2026-01-20,25521061,no reported gap
+star-wars-visions-03,13,2026-01-21,2026-01-27,27808812,no reported gap
+star-wars-visions-03,14,2026-01-28,2026-02-03,30060914,no reported gap
+star-wars-visions-03,15,2026-02-04,2026-02-10,32362561,no reported gap
+star-wars-visions-03,16,2026-02-11,2026-02-17,34614868,no reported gap
+star-wars-visions-03,17,2026-02-18,2026-02-24,36902482,no reported gap
+star-wars-visions-03,18,2026-02-25,2026-03-03,38824587,no reported gap
+star-wars-visions-03,19,2026-03-04,2026-03-10,40815572,no reported gap
+star-wars-visions-03,20,2026-03-11,2026-03-17,42917800,no reported gap
+star-wars-visions-03,21,2026-03-18,2026-03-24,44941432,no reported gap
+star-wars-visions-03,22,2026-03-25,2026-03-31,47060159,no reported gap
+star-wars-visions-03,23,2026-04-01,2026-04-07,49266470,no reported gap
+star-wars-visions-03,24,2026-04-08,2026-04-14,51357436,no reported gap
+star-wars-visions-03,25,2026-04-15,2026-04-21,53475123,no reported gap
+star-wars-visions-03,26,2026-04-22,2026-04-28,55376447,no reported gap
+tales-of-the-jedi-01,1,2022-10-26,2022-11-01,302014,no reported gap
+tales-of-the-jedi-01,2,2022-11-02,2022-11-08,461258,no reported gap
+tales-of-the-jedi-01,3,2022-11-09,2022-11-15,585849,no reported gap
+tales-of-the-jedi-01,4,2022-11-16,2022-11-22,697960,no reported gap
+tales-of-the-jedi-01,5,2022-11-23,2022-11-29,798820,no reported gap
+tales-of-the-jedi-01,6,2022-11-30,2022-12-06,891942,no reported gap
+tales-of-the-jedi-01,7,2022-12-07,2022-12-13,979889,no reported gap
+tales-of-the-jedi-01,8,2022-12-14,2022-12-20,1064958,no reported gap
+tales-of-the-jedi-01,9,2022-12-21,2022-12-27,1143182,no reported gap
+tales-of-the-jedi-01,10,2022-12-28,2023-01-03,1218107,no reported gap
+tales-of-the-jedi-01,11,2023-01-04,2023-01-10,1298413,no reported gap
+tales-of-the-jedi-01,12,2023-01-11,2023-01-17,1378420,no reported gap
+tales-of-the-jedi-01,13,2023-01-18,2023-01-24,1463672,no reported gap
+tales-of-the-jedi-01,14,2023-01-25,2023-01-31,1548323,no reported gap
+tales-of-the-jedi-01,15,2023-02-01,2023-02-07,1632127,no reported gap
+tales-of-the-jedi-01,16,2023-02-08,2023-02-14,1708819,no reported gap
+star-wars-visions-the-ninth-jedi-01,1,2026-08-14,2026-08-20,1155340,sampling gap
+star-wars-visions-the-ninth-jedi-01,2,2026-08-21,2026-08-27,2461452,no reported gap
+star-wars-visions-the-ninth-jedi-01,3,2026-08-28,2026-09-03,3750223,no reported gap
+star-wars-visions-the-ninth-jedi-01,4,2026-09-04,2026-09-10,4923708,no reported gap
+star-wars-visions-the-ninth-jedi-01,5,2026-09-11,2026-09-17,5905903,no reported gap
+star-wars-visions-the-ninth-jedi-01,6,2026-09-18,2026-09-24,6868406,no reported gap
+star-wars-visions-the-ninth-jedi-01,7,2026-09-25,2026-10-01,7930004,no reported gap
+star-wars-visions-the-ninth-jedi-01,8,2026-10-02,2026-10-08,9042419,no reported gap
+star-wars-visions-the-ninth-jedi-01,9,2026-10-09,2026-10-15,10050643,no reported gap
+star-wars-visions-the-ninth-jedi-01,10,2026-10-16,2026-10-22,11141224,no reported gap
+star-wars-visions-the-ninth-jedi-01,11,2026-10-23,2026-10-29,12307373,no reported gap
+star-wars-visions-the-ninth-jedi-01,12,2026-10-30,2026-11-05,13458966,no reported gap
+star-wars-visions-the-ninth-jedi-01,13,2026-11-06,2026-11-09,14053073,short final interval
